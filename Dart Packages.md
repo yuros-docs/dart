@@ -183,7 +183,7 @@ tidak ada
 tidak ada
 
 ## Compability
-package digunakan proyek dart dan flutter dengan menambahkannya lewat `oubspec.yaml`. Dukungan platform tiap package berbeda, jadi perlu di periksa di pub.dev.
+package digunakan proyek dart dan flutter dengan menambahkannya lewat `pubspec.yaml`. Dukungan platform tiap package berbeda, jadi perlu di periksa di pub.dev.
 
 ## Reference
 - ref 1 : W3Schools. (n.d.). *Dart packages*. https://www.w3schools.com/dart/dart_packages.php
