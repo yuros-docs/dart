@@ -95,7 +95,7 @@ Hasil: 5
 
 ### **Penjelasan**
 
-ada kode tersebut, `String? username` digunakan untuk membuat variabel username yang dapat menyimpan teks atau `null`. Selanjutnya, `int total` membuat variabel total dengan tipe data integer untuk menyimpan hasil perhitungan. Perintah `username?.length` digunakan untuk menghitung jumlah karakter pada variabel username jika memiliki nilai. Namun, karena username masih bernilai `null`, operator `?? 5` memberikan nilai pengganti berupa angka 5. Terakhir, `print(total)` digunakan untuk menampilkan hasil akhir dari variabel total, yaitu 5.
+Pada kode tersebut, `String? username` digunakan untuk membuat variabel username yang dapat menyimpan teks atau `null`. Selanjutnya, `int total` membuat variabel total dengan tipe data integer untuk menyimpan hasil perhitungan. Perintah `username?.length` digunakan untuk menghitung jumlah karakter pada variabel username jika memiliki nilai. Namun, karena username masih bernilai `null`, operator `?? 5` memberikan nilai pengganti berupa angka 5. Terakhir, `print(total)` digunakan untuk menampilkan hasil akhir dari variabel total, yaitu 5.
 
 ##  code snipet 5
 Operator ?[]
