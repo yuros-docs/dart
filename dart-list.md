@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T21:23:00+07:00
+date: 28-12-2026
 title: Dart Lists
 group: Dart
 sorts: 31
@@ -11,7 +11,10 @@ description: Creating and using lists to store multiple values in a single Dart 
 ## General
 
 List menyimpan banyak nilai dalam satu variabel. Nilai-nilai di dalamnya disebut item atau elemen.
-List dibuat dengan menuliskan item di dalam kurung siku `[]` yang dipisahkan koma. Elemen disimpan secara berurutan dan boleh berisi nilai yang sama lebih dari satu kali. Di banyak bahasa pemrograman lain, struktur ini disebut array.
+
+List dibuat dengan menuliskan item di dalam kurung siku `[]` yang dipisahkan koma.
+
+Elemen disimpan secara berurutan dan boleh berisi nilai yang sama lebih dari satu kali. Di banyak bahasa pemrograman lain, struktur ini disebut array.
 
 Setiap list memiliki tipe untuk elemennya. Dart dapat menentukan tipe secara otomatis, atau tipenya ditulis sendiri dengan `List<Type>`. 
 Properti `length` menunjukkan jumlah item, sedangkan `isEmpty` dan `isNotEmpty` menunjukkan apakah list berisi item atau tidak.
@@ -110,7 +113,7 @@ void main() {
 
 ## Technical Summary
 
-List di Dart adalah kumpulan elemen berurutan dan bertipe. Kemampuan untuk diubah bergantung pada jenisnya: growable, fixed-length, atau unmodifiable.
+---
 
 ## Spesifications
 
@@ -123,4 +126,5 @@ List di Dart adalah kumpulan elemen berurutan dan bertipe. Kemampuan untuk diuba
 ## Reference
 
 W3Schools. (nd). Daftar Dart . W3Schools. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/dart/dart_lists.php
+
 Pemrograman Dart - daftar . (2024). Tutorialspoint.Com. https://www.tutorialspoint.com/dart_programming/dart_programming_lists.htm
