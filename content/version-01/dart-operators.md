@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "Dart Operators"
 group: "Dart"
-sorts: 1
+sorts: 18
 terms: "programing"
 owner: Wafa Azizah
 description: "Pengenalan operator di Dart"
