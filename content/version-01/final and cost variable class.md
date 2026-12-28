@@ -48,11 +48,11 @@ void main() {
 Memperlihatkan variabel yang nilainya diubah, variabel nullable (`int?`) yang bernilai awal `null`, serta variabel `late` yang diisi belakangan sebelum dibaca.
 
 void main() {
-  // Pakai var (tipe ditentukan otomatis)
+  Pakai var (tipe ditentukan otomatis)
   var nama = 'Anifa';
   var kelas = '3C';
 
-  // Pakai tipe data eksplisit
+  Pakai tipe data eksplisit
   int nomorAbsen = 3;
   double nilaiUts = 87.5;
   bool aktifKuliah = true;
@@ -80,15 +80,15 @@ void main() {
   final waktuAkses = DateTime.now();
   final daftarHadir = ['Anifa', 'Bintang'];
 
-  // Isi list final masih boleh ditambah
+  Isi list final masih boleh ditambah
   daftarHadir.add('Citra');
 
   print('Kampus       : $kampus');
   print('Waktu akses  : $waktuAkses');
   print('Daftar hadir : $daftarHadir');
 
-  // Error kalau variabelnya diarahkan ke nilai/list baru:
-  // daftarHadir = ['Dimas'];
+  Error kalau variabelnya diarahkan ke nilai/list baru:
+  daftarHadir = ['Dimas'];
 }
 
 ###  code snipet 4
@@ -108,15 +108,15 @@ void main() {
 menggabungkan `const` (aturan tetap), `final` (data transaksi saat jalan), dan `var` (total belanja yang bertambah).
 
 void main() {
-  // const: nilai tetap sejak kode ditulis
+  const: nilai tetap sejak kode ditulis
   const String namaKantin = 'Kantin Kampus 3C';
   const double tarifPajak = 0.10;
 
-  // final: baru diketahui saat transaksi berjalan lalu tidak diubah lagi
+  final: baru diketahui saat transaksi berjalan lalu tidak diubah lagi
   final String pembeli = 'Anifa';
   final DateTime tanggalTransaksi = DateTime.now();
 
-  // var: nilainya berubah selama item ditambahkan
+   var: nilainya berubah selama item ditambahkan
   var subtotal = 0;
   subtotal += 15000; // Nasi goreng
   subtotal += 5000;  // Es teh manis
