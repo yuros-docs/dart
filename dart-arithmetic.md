@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "Dart Arithmetic Operators"
 group: "Dart"
-sorts: 2
+sorts: 19
 terms: "programing"
 owner: Wafa Azizah
 description: "Operator aritmetika di Dart"
