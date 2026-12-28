@@ -1,7 +1,7 @@
 ---
 date: 2026-12-27T09:00:00+07:00
 title: "Dart Imports"
-group: ""
+group: "Dart Libraries"
 sorts: 2
 terms: "programming"
 owner: Laras Kinanthi Annanto
@@ -60,13 +60,13 @@ void main() {
 }
 ```
 ## Security and Privacy
-tidak ada
+Contain of information about security and privacy
 
 ## Technical Summary
-tidak ada
+Contain of information about tecnical things
 
 ## Spesifications
-tidak ada
+Contain of information about technology spesification
 
 ## Compability
 - `dart:math` bisa digunakan di aplikasi native dan web
