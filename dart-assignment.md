@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "Dart Assignment Operators"
 group: "Dart"
-sorts: 3
+sorts: 20
 terms: "programing"
 owner: Wafa Azizah
 description: "Operator penugasan di Dart"
