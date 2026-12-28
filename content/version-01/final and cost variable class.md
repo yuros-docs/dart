@@ -27,11 +27,11 @@ Conain of example of code
 Menyimpan teks, bilangan bulat, desimal, dan boolean, lalu mencetaknya memakai *string interpolation*.
 
 void main() {
-  // Pakai var (tipe ditentukan otomatis)
+ Pakai var (tipe ditentukan otomatis)
   var nama = 'Anifa';
   var kelas = '3C';
 
-  // Pakai tipe data eksplisit
+ Pakai tipe data eksplisit
   int nomorAbsen = 3;
   double nilaiUts = 87.5;
   bool aktifKuliah = true;
