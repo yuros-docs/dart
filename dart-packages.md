@@ -1,7 +1,7 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-27T09:00:00+07:00
 title: "Dart Packages"
-group: ""
+group: "Dart Libraries"
 sorts: 2
 terms: "programming"
 owner: Laras Kinanthi Annanto
@@ -177,10 +177,10 @@ void main() {
 Periksa package di pub.dev sebelum pakai, terutama pada publisher dan tanggal pembaruannya.
 
 ## Technical Summary
-tidak ada
+Contain of information about tecnical things
 
 ## Spesifications
-tidak ada
+Contain of information about technology spesification
 
 ## Compability
 package digunakan proyek dart dan flutter dengan menambahkannya lewat `pubspec.yaml`. Dukungan platform tiap package berbeda, jadi perlu di periksa di pub.dev.
