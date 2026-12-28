@@ -10,7 +10,9 @@ description: Accessing and searching items in a Dart list
 
 ## General
 
-Setiap elemen dalam list memiliki nomor urut yang disebut indeks. Elemen pertama berindeks 0, elemen kedua berindeks 1, dan seterusnya. Elemen diambil dengan menuliskan indeksnya di dalam kurung siku setelah nama list. Elemen terakhir selalu berindeks panjang list dikurangi 1.
+Setiap elemen dalam list memiliki nomor urut yang disebut indeks. Elemen pertama berindeks 0, elemen kedua berindeks 1, dan seterusnya.
+
+Elemen diambil dengan menuliskan indeksnya di dalam kurung siku setelah nama list. Elemen terakhir selalu berindeks panjang list dikurangi 1.
 
 Item pertama dan terakhir dapat diambil dengan properti `first` dan `last`.
 
@@ -33,7 +35,7 @@ Elemen pada indeks awal ikut diambil, sedangkan elemen pada indeks akhir tidak. 
 
 **Index Out of Range**
 
-Menggunakan indeks yang tidak ada di dalam list akan memunculkan `RangeError` saat program dijalankan. Dart juga tidak mendukung indeks negatif seperti `fruits[-1]`; gunakan `last` untuk mengambil elemen terakhir.
+Menggunakan indeks yang tidak ada di dalam list akan memunculkan `RangeError` saat program dijalankan. Dart juga tidak mendukung indeks negatif seperti `fruits[-1]` gunakanlah `last` untuk mengambil elemen terakhir.
 
 ## Attribute
 ---
