@@ -129,7 +129,7 @@ Cascade notation tidak memiliki dampak langsung terhadap keamanan dan privasi.
 ## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang perlu dicantumkan dalam dokumentasi ini karena pembahasan berfokus pada fungsi dan penggunaan Cascade notation dalam bahasa pemrograman Dart.
 
-## Compatibility
+## Compability
 | Platform | Mendukung Cascade Notation | Keterangan |
 |---|---|---|
 | Dart | Ya | Fitur bawaan bahasa Dart |
