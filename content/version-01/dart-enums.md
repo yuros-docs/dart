@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28 09:00:00+ 07:00
-title: "Dart Enums"
+date: 2026-12-29
+title: "dart enums"
 group: "Dart"
-sorts: 26
+sorts: 63
 terms: "programming"
 owner: Susilawati
 description: "Pengertian dan cara penggunaan Enums pada bahasa pemrograman Dart."
