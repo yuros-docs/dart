@@ -1,8 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-24T09:00:00+07:00
 title: "Dart Collection If and For"
 group: "Dart"
-sorts: 2
+sorts: 40
 terms: "programing"
 owner: Shanaya Maudy Ayunda
 description: "Dokumentasi sederhana tentang penggunaan if dan for langsung di dalam collection literal Dart."
@@ -162,6 +162,6 @@ void main() {
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/dart/dart_collection_if_for.php
 
 
