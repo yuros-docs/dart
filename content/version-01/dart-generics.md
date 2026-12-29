@@ -1,6 +1,6 @@
 ---
 date: 2026-12-29
-title: "Dart Generics"
+title: "dart generics"
 group: "Dart"
 sorts: 64
 terms: "programming"
