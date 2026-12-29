@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 21:00:00 +07:00
+date: 2026-12-27T21:00:00+07:00
 title: Dart Null Operations
 group: Dart
 sorts: 24
@@ -154,8 +154,11 @@ Null-aware Operators digunakan untuk menangani nilai nullable, yaitu nilai yang 
 ## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang perlu dicantumkan dalam dokumentasi ini karena pembahasan berfokus pada fungsi dan penggunaan Null-aware Operators dalam bahasa pemrograman Dart.
 
-## Compability
-Null-aware Operators merupakan fitur bawaan bahasa pemrograman Dart sehingga dapat digunakan dalam pengembangan aplikasi berbasis Dart. Fitur ini juga dapat digunakan dalam Flutter karena Flutter menggunakan Dart sebagai bahasa pemrograman utamanya.
+## Compatibility
+| Platform | Mendukung Null-aware Operators | Keterangan |
+|---|---|---|
+| Dart | Ya | Fitur bawaan bahasa Dart |
+| Flutter | Ya | Flutter menggunakan Dart sebagai bahasa pemrograman utamanya |
 
 ## Reference
 W3Schools. (n.d.). Dart null-aware operators. https://www.w3schools.com/dart/dart_operators_null.php 
