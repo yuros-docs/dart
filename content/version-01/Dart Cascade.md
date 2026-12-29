@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27T21:52:00+07:00
+date: 2026-12-24T09:00:00+07:00
 title: Dart Cascade
 group: Dart
 sorts: 25
-terms: programming
+terms: programing
 owner: Aliffia Fitri Syaqillah
 description: Mengenal Cascade Notation di Dart, cara menulis beberapa perintah pada satu objek tanpa mengulang nama variabel, mulai dari penggunaan pada StringBuffer dan List hingga penanganan objek yang bernilai null
 ---
