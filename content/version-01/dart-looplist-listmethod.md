@@ -1,17 +1,12 @@
-**date: 2026-12-25**
-
-**title: "Dart Loop Lists dan Dart List Methods"**
-
-**group: "DART"**
-
-**sorts: 2**
-
-**terms: "programing"**
-
-**owner: Puja Rahma Andini**
-
-description: "Dokumentasi gabungan perulangan List (for-in, for berindeks, forEach, asMap) serta metode dan 
-properti utama List di Dart beserta 5 contoh kode dari materi acuan."
+---
+date: 2026-12-25T19:00:00+07:00
+title: "Dart Loop Lists dan Dart List Methods"
+group: "Dart"
+sorts: 34, 35
+terms: "programing"
+owner: puja rahma andini
+description: "Dokumentasi gabungan perulangan List (for-in, for berindeks, forEach, asMap) serta metode dan
+properti utama List di Dart beserta 5 contoh kode dari materi acuan"
 ---
 
 ## General
@@ -30,7 +25,6 @@ any() dan every(): Metode ini any()akan mengembalikan nilai truejika setidaknya 
 ## Attribute
 Dokumentasi ini berada pada tingkat dasar hingga menengah dengan fokus pada pengolahan koleksi `List` dan `Iterable` di Dart. Cakupan materinya menggabungkan teknik perulangan dan metode bawaan untuk iterasi, penyaringan, pengurutan, transformasi, serta agregasi data melalui 5 contoh kode.
 ## Example
-Conain of example of code
 ### contoh 1 perulangan for-in
 void main() {
   final fruits = ['apple', 'banana', 'cherry'];
