@@ -1,8 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-24T09:00:00+07:00
 title: "Dart Loop Maps"
 group: "Dart"
-sorts: 1
+sorts: 39
 terms: "programing"
 owner: Shanaya Maudy Ayunda
 description: "Dokumentasi sederhana tentang perulangan pada Map di Dart"
@@ -165,6 +165,10 @@ Budi mengambil jurusan Sistem Informasi
 
 ## Security and Privacy
 
+Perulangan pada Map dapat digunakan untuk menampilkan data berdasarkan key dan value. Karena itu, perlu diperhatikan data apa saja yang ditampilkan melalui perulangan. Jika Map berisi informasi pribadi, seperti alamat email, nomor telepon, atau data pengguna lainnya, pastikan informasi tersebut hanya ditampilkan kepada pihak yang memiliki izin.
+
+Penggunaan null check operator (`!`) juga perlu diperhatikan. Operator ini sebaiknya digunakan ketika kita yakin bahwa nilai yang diakses tidak bernilai null agar tidak menimbulkan error saat program dijalankan.
+
 ## Technical Summary
 
 - `.keys` mengambil semua key.
@@ -173,12 +177,16 @@ Budi mengambil jurusan Sistem Informasi
 - `forEach()` menjalankan fungsi untuk setiap pasangan data.
 - `for-in` cocok jika kita membutuhkan kontrol seperti `break` dan `continue`.
 
+## Spesifications
+
+None
+
 ## Compability
 
 Perulangan Map merupakan fitur bahasa Dart dan dapat digunakan bersama tipe data `Map`, termasuk dalam proyek Dart dan Flutter.
 
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, https://www.w3schools.com/dart/dart_maps_loop.php
 
 
