@@ -2,7 +2,7 @@
 date: 2026-12-27T09:00:00 +0700
 title: Dart Getter and Setter
 group: Dart
-sort: 56
+sorts: 56
 terms: Progamming
 owner: Arleska Nur Aprily
 description: Pengertian, contoh, keamanan, dan penggunaan getter dan setter pada Dart
