@@ -141,6 +141,7 @@ Teknologi | Keterangan |
 | Flutter | Didukung jika memakai Dart 3+ | 
 
 ## Reference
+- Dart. (n.d.). Branches. Retrieved December 29, 2026, from https://dart.dev/language/branches
 - W3Schools. (n.d.). Dart switch expressions. https://www.w3schools.com/dart/dart_switch_expressions.php
 
 
