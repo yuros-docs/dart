@@ -3,7 +3,7 @@ date: 2026-12-29
 title: "Dart Custom Exceptions"
 group: "Dart"
 sorts: 72
-terms: "programing"
+terms: "programming"
 owner: Dimas Adikara Syamsuddin
 description: "Penjelasan dan contoh dari Dart Custom Exceptions."
 ---
