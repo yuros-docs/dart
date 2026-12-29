@@ -1,8 +1,8 @@
 ---
-date: 2026-12-24 09:00:00 +0700
+date: 2026-12-27T09:00:00 +0700
 title: Dart Getter and Setter
 group: Dart
-sort: 1
+sort: 56
 terms: Progamming
 owner: Arleska Nur Aprily
 description: Pengertian, contoh, keamanan, dan penggunaan getter dan setter pada Dart
@@ -286,14 +286,14 @@ void main() {
 ## Technical Summary
 Getter dan setter diakses seperti field, tetapi menjalankan kode. Getter terhitung dijalankan setiap kali dibaca. Filed `final hanya meiliki getter bawaan, sedangkan field biasa memiliki getter dan setter bawaan.
 
-## Specification
+## Spesification
 | Aspek | Getter | Setter |
 |---|---|---|
 | Kata kunci | `get` | `set` |
 | Parameter | Tidak ada | Tepat satu
 | Pemanggilan | `objek,nam` | `objek.nam = nilai` |
 
-## Compatibility
+## Compability
 | Teknologi | Dukungan | Keterangan |
 |---|---|---|
 | Dart dan Flutter | Ya | Fitur bawaan bahasa |
@@ -303,5 +303,4 @@ Getter dan setter diakses seperti field, tetapi menjalankan kode. Getter terhitu
 | Javs | Konsep serupa | Metode `getX()` dan `setX()` |
 
 ## Reference 
-Dart.(n.d.).*Methods*.Retrived December 27,2026,from https://dart.dev/language/methods
 W3Schools.(n.d.).*Dart getter and Setter*.Retrived December 27,2026,from https://www.w3schools.com/dart/dart_getters_setters.php
