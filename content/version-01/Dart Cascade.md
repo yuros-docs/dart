@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 21:52:00 +07:00
+date: 2026-12-27T21:52:00+07:00
 title: Dart Cascade
 group: Dart
 sorts: 25
@@ -129,8 +129,11 @@ Cascade notation tidak memiliki dampak langsung terhadap keamanan dan privasi.
 ## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang perlu dicantumkan dalam dokumentasi ini karena pembahasan berfokus pada fungsi dan penggunaan Cascade notation dalam bahasa pemrograman Dart.
 
-## Compability
-Cascade notation merupakan fitur bawaan bahasa pemrograman Dart sehingga dapat digunakan dalam pengembangan aplikasi berbasis Dart. Fitur ini juga dapat digunakan dalam Flutter karena Flutter menggunakan Dart sebagai bahasa pemrograman utamanya.
+## Compatibility
+| Platform | Mendukung Cascade Notation | Keterangan |
+|---|---|---|
+| Dart | Ya | Fitur bawaan bahasa Dart |
+| Flutter | Ya | Flutter menggunakan Dart sebagai bahasa pemrograman utamanya |
 
 ## Reference
 W3Schools. (n.d.). Dart cascade notation. https://www.w3schools.com/dart/dart_cascade.php
