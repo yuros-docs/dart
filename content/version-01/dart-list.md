@@ -121,7 +121,9 @@ void main() {
 
 ## Compability
 
----
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 
