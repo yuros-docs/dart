@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27T21:00:00+07:00
+date: 2026-12-24T09:00:00+07:00
 title: Dart Null Operations
 group: Dart
 sorts: 24
-terms: programming
+terms: programing
 owner: Aliffia Fitri Syaqillah
 description: Cara menangani nilai null di Dart dengan operator null-aware
 ---
