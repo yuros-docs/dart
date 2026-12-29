@@ -21,7 +21,7 @@ Cascade Notation merupakan fitur dalam bahasa pemrograman Dart yang memungkinkan
 - ?.. (Null-aware Cascade)
 
 ## Example
-##  code snipet 1
+### code snipet 1
 Cascade tanpa operator
 ```dart
 void main() {
@@ -40,7 +40,7 @@ Hasil: Good Afternoon.
 
 Pada kode tersebut, void main() merupakan fungsi utama yang pertama kali dijalankan ketika program Dart dimulai. Selanjutnya, var text = StringBuffer() digunakan untuk membuat variabel text dengan objek StringBuffer yang berfungsi menyusun teks secara bertahap. Perintah text.write('Good') digunakan untuk menambahkan teks Good ke dalam objek text, sedangkan text.write(' ') menambahkan spasi di antara kata. Kemudian, text.write('Afternoon') digunakan untuk menambahkan teks Afternoon setelah kata sebelumnya. Terakhir, print(text) digunakan untuk menampilkan seluruh teks yang telah digabungkan, yaitu Good Afternoon.
 
-##  code snipet 2
+### code snipet 2
 Operator ..
 ```dart
 void main() {
@@ -58,7 +58,7 @@ Hasil: Good Evening.
 
 Pada kode tersebut, void main() merupakan fungsi utama yang menjalankan seluruh perintah program. Selanjutnya, var text = StringBuffer() digunakan untuk membuat variabel text dengan objek StringBuffer yang berfungsi menyusun teks secara bertahap. Perintah ..write('Good') digunakan untuk menambahkan teks Good ke dalam objek text. Kemudian, ..write(' ') menambahkan spasi, sedangkan ..write('Evening') menambahkan teks Evening setelah spasi. Penggunaan operator Cascade membuat seluruh perintah tersebut dijalankan pada objek yang sama tanpa harus menuliskan nama variabel text berulang kali. Terakhir, print(text) digunakan untuk menampilkan hasil gabungan teks, yaitu Good Evening. Pada penggunaan Cascade, tanda titik koma (;) hanya ditulis pada akhir seluruh rangkaian perintah karena Cascade dianggap sebagai satu pernyataan.
 
-##  code snipet 3
+### code snipet 3
 Cascade dengan List
 ```dart
 void main() {
@@ -76,7 +76,7 @@ Hasil: [Comic, Dictionary].
 
 Pada kode tersebut, void main() merupakan fungsi utama yang menjalankan seluruh perintah program. Selanjutnya, var books = ['Novel'] digunakan untuk membuat variabel books yang berisi List dengan satu elemen, yaitu Novel. Perintah ..add('Comic') digunakan untuk menambahkan elemen Comic ke dalam List books, sedangkan ..add('Dictionary') menambahkan elemen Dictionary. Kemudian, ..remove('Novel') digunakan untuk menghapus elemen Novel dari List tersebut. Terakhir, print(books) digunakan untuk menampilkan isi List setelah mengalami penambahan dan penghapusan data, sehingga hasilnya adalah Comic dan Dictionary.
 
-##  code snipet 4
+### code snipet 4
 Cascade mengembalikan objek
 ```dart
 void main() {
@@ -91,7 +91,7 @@ Hasil: [60, 70, 85, 95].
 
 Pada kode tersebut, void main() merupakan fungsi utama yang menjalankan seluruh perintah program. Selanjutnya, var scores = [85, 60, 95, 70] digunakan untuk membuat variabel scores yang berisi kumpulan angka dalam sebuah List. Perintah ..sort() digunakan untuk mengurutkan seluruh angka dalam List dari nilai terkecil hingga terbesar. Dengan menggunakan operator Cascade, variabel scores tetap menyimpan objek List yang sudah diurutkan, bukan hasil kembalian dari metode sort(). Terakhir, print(scores) digunakan untuk menampilkan isi List setelah diurutkan, yaitu 60, 70, 85, dan 95.
 
-##  code snipet 5
+### code snipet 5
 Operator ?..
 ```dart
 StringBuffer? activity = StringBuffer();
