@@ -177,7 +177,7 @@ Penggunaan null check operator (`!`) juga perlu diperhatikan. Operator ini sebai
 - `forEach()` menjalankan fungsi untuk setiap pasangan data.
 - `for-in` cocok jika kita membutuhkan kontrol seperti `break` dan `continue`.
 
-## Specification
+## Spesifications
 
 None
 
