@@ -154,7 +154,7 @@ Null-aware Operators digunakan untuk menangani nilai nullable, yaitu nilai yang 
 ## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang perlu dicantumkan dalam dokumentasi ini karena pembahasan berfokus pada fungsi dan penggunaan Null-aware Operators dalam bahasa pemrograman Dart.
 
-## Compatibility
+## Compability
 | Platform | Mendukung Null-aware Operators | Keterangan |
 |---|---|---|
 | Dart | Ya | Fitur bawaan bahasa Dart |
@@ -162,6 +162,3 @@ Tidak terdapat spesifikasi teknis khusus yang perlu dicantumkan dalam dokumentas
 
 ## Reference
 W3Schools. (n.d.). Dart null-aware operators. https://www.w3schools.com/dart/dart_operators_null.php 
-  
-
-
