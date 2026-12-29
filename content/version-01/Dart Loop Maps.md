@@ -1,8 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-24T09:00:00+07:00
 title: "Dart Loop Maps"
 group: "Dart"
-sorts: 1
+sorts: 39
 terms: "programing"
 owner: Shanaya Maudy Ayunda
 description: "Dokumentasi sederhana tentang perulangan pada Map di Dart"
@@ -179,6 +179,6 @@ Perulangan Map merupakan fitur bahasa Dart dan dapat digunakan bersama tipe data
 
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, https://www.w3schools.com/dart/dart_maps_loop.php
 
 
