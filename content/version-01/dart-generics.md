@@ -1,39 +1,39 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: "dart generics"
-group: "Dart"
+group: "dart"
 sorts: 64
 terms: "programming"
 owner: Susilawati
 description: "Pengertian dan cara penggunaan Generics pada bahasa pemrograman Dart."
 ---
 
-# General
-## 1. Pengertian Dart Generics
+## General
+### 1. Pengertian Dart Generics
 `Generics` memungkinkan untuk menulis kode yang dapat bekerja dengan banyak tipe data, tetapi tetap aman secara tipe (*type-safe*). Artinya, Dart akan memeriksa tipe data dan menghentikan program jika kita menggunakan tipe yang salah.
 Tipe data di dalam tanda kurung sudut `<>` disebut **type argument**, misalnya pada `List<String>` atau `Map<String, int>`. Jika kita mencoba memasukkan tipe data yang salah (misalnya angka ke dalam `List<String>`), Dart akan menampilkan *error*.
 
-## 2. Generic Classes
+### 2. Generic Classes
 Kita dapat membuat *class* generik sendiri dengan meletakkan parameter tipe di dalam `<>` setelah nama *class*. Berdasarkan konvensi, parameter tipe ditulis dengan satu huruf kapital seperti `T` (singkatan dari *type*). Di dalam *class*, `T` mewakili tipe data asli yang baru ditentukan saat objek dibuat.
 
-## 3. Several Type Parameters
+### 3. Several Type Parameters
 Sebuah *class* dapat memiliki lebih dari satu parameter tipe yang dipisahkan dengan tanda koma, seperti pada `Map<K, V>`.
 
-## 4. Generic Functions
+### 4. Generic Functions
 Sebuah fungsi juga dapat memiliki parameter tipe dengan menuliskannya di dalam tanda `<>` setelah nama fungsi.
 
-## 5. Bounded Types
+### 5. Bounded Types
 Terkadang parameter tipe perlu dibatasi agar hanya menerima tipe data tertentu. Kita dapat menggunakan kata kunci `extends` untuk menetapkan batas (*bound*), misalnya `T extends num` yang berarti `T` harus berupa `num`, `int`, atau `double`.
 
-# Attributes
+## Attributes
 
 - `<>`: tanda kurung sudut untuk menuliskan *type argument* atau *type parameter*.
 - `T`: konvensi nama parameter tipe (*type*) pada *class* atau fungsi generik.
 - `extends`: kata kunci untuk membatasi tipe data yang diizinkan (*bounded types*).
 - `List<T>` dan `Map<K, V>`: contoh koleksi bawaan Dart yang menggunakan `Generics`.
 
-# Example
-## 1. Contoh Generics pada List dan Map
+## Example
+### code snipet 1: Generics pada List dan Map
 ```dart
 void main() {
   List<String> fruits = ['apple', 'banana'];
@@ -53,7 +53,7 @@ void main() {
 ```
 **Penjelasan:** `List<String>` hanya boleh menyimpan teks, sedangkan `Map<String, int>` menyimpan pasangan kunci bertipe teks dan nilai bertipe angka bulat.
 
-## 2. Contoh Generic Class
+### code snipet 2: Generic Class
 ```dart
 class Box<T> {
   T content;
@@ -79,7 +79,7 @@ A gift
 ```
 **Penjelasan:** Satu *class* `Box<T>` dapat digunakan untuk menyimpan teks (`Box<String>`) maupun angka (`Box<int>`).
 
-## 3. Contoh Several Type Parameters
+### code snipet 3: Several Type Parameters
 ```dart
 class Pair<A, B> {
   A first;
@@ -106,7 +106,7 @@ true and 3.14
 ```
 **Penjelasan:** *Class* `Pair<A, B>` menerima dua parameter tipe sekaligus sehingga dapat menampung dua tipe data berbeda dalam satu objek.
 
-## 4. Contoh Generic Function
+### code snipet 4: Generic Function
 ```dart
 T firstItem<T>(List<T> items) {
   return items[0];
@@ -130,7 +130,7 @@ Liam
 ```
 **Penjelasan:** Fungsi `firstItem<T>` mengembalikan elemen pertama dari sebuah *list*. Untuk *list* teks hasilnya `String`, dan untuk *list* angka hasilnya `int`.
 
-## 5. Contoh Bounded Types
+### code snipet 5: Bounded Types
 ```dart
 T biggest<T extends num>(List<T> values) {
   var max = values[0];
@@ -154,15 +154,15 @@ void main() {
 ```
 **Penjelasan:** Karena `T extends num` memastikan `T` selalu berupa angka, operator `>` dapat digunakan untuk mencari nilai terbesar dari daftar. Jika diisi teks seperti `['cat', 'dog']`, Dart akan menampilkan *error*.
 
-# Security and Privacy
+## Security and Privacy
 `Generics` menjaga keamanan tipe data (*type safety*) dengan menolak nilai yang tidak sesuai sejak proses pemeriksaan kode, misalnya memasukkan angka ke dalam `List<String>` atau teks ke dalam `Box<int>`.
 
-# Technical Summary
+## Technical Summary
 `Generics` menggunakan parameter tipe di dalam tanda `<>` untuk membangun koleksi, *class*, dan fungsi yang dapat digunakan ulang bagi berbagai tipe data, termasuk pembatasan tipe menggunakan `extends`.
 
-# Compatibility
+## Compability
 Didukung pada bahasa pemrograman **Dart** dan *framework* **Flutter** untuk pengembangan aplikasi *mobile*, *web*, dan *desktop*.
 
-# Referensi
+## Referensi
 W3Schools. (n.d.). Dart Generics. Retrieved December 28, 2026, from https://www.w3schools.com/dart/dart_generics.php
 
