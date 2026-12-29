@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: Dart Return Values
 group: Dart
 sorts: 45
@@ -27,11 +27,10 @@ Suatu fungsi hanya dapat mengembalikan satu nilai. Untuk mengembalikan beberapa 
 return  : Untuk mengirimkan nilai kembali ke kode yang memanggilnya.
 
 ## Example
-Conain of example of code
 
 ###  Code Snipet 1
 Contoh kode Dart Return :
-
+```
 int multiplyByFive(int x) {
   return x * 7;
 }
@@ -40,10 +39,10 @@ void main() {
   print(multiplyByFive(5));
   print(multiplyByFive(9));
 }
-
+```
 ##  Code Snipet 2
 Contoh kode Dart Return :
-
+```
 double area(double width, double height) {
   return width * height;
 }
@@ -52,10 +51,10 @@ void main() {
   double bedroom = area(3.0, 3.0);
   print('Total: ${kitchen + bedroom} square meters');
 }
-
+```
 ##  Code Snipet 3
 Contoh Kode Early Return:
-
+```
 String grade(int score) {
   if (score >= 86) {
     return 'A';
@@ -73,10 +72,10 @@ void main() {
   print(grade(72));
   print(grade(30));
 }
-
+```
 ##  Code Snipet 4
 Contoh Kode Void Return :
-
+```
 void checkAge(int age) {
   if (age < 0) {
     print('Not a valid age');
@@ -88,27 +87,28 @@ void main() {
   checkAge(25);
   checkAge(-3);
 }
-
+```
 ##  Code Snipet 5
 Contoh kode yang gagal running karena mengembalikan nilai dengan tipe yang salah:
+```
 int getScore() {
   return 'ten';
 }
 void main() {
   print(getScore());
 }
+```
 
 ## Technical Summary
-Contain of information about tecnical things
+-
 ## Spesifications
-Contain of information about technology spesification
 - Dart Programming Language Specification
   
 ## Compability
-Contain of compability of subject to another technology, using table for this kind of informtion.
-Tidak ditemukan kompatibilitas 
+| Versi | Dukungan | Keterangan|
+| ----------- | ----------- | ----------- |
+| Typejs V3| Didukung  | Return didukung sejak versi tersebut |
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-- W3Schools Dart Return: https://www.w3schools.com/dart/dart_return.php
-- Dart Language Specification : https://dart.dev/resources/language/spec
+- W3Schools.(2026). Dart Return: https://www.w3schools.com/dart/dart_return.php
+- Dart. (2026). Dart Language Specification : https://dart.dev/resources/language/spec
