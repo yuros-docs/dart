@@ -27,7 +27,7 @@ Operator Null-aware digunakan untuk menangani nilai yang bersifat nullable, yait
 | `a?[i]` | Null-aware index | Mengakses elemen ke-i, atau menghasilkan null jika a bernilai null. |
 
 ## Example
-##  code snipet 1
+### code snipet 1
 Operator ??
 ```dart
 void main() {
@@ -44,7 +44,7 @@ Hasil: 18 dan 4
 
 Pada kode tersebut, `void main()` merupakan fungsi utama yang pertama kali dijalankan ketika program Dart dimulai. Selanjutnya, `int? age` digunakan untuk membuat variabel bernama age dengan tipe data integer yang dapat menyimpan nilai `null`. Perintah `int.tryParse('abc')` berfungsi untuk mengubah teks menjadi angka, tetapi karena teks `'abc'` bukan merupakan angka, hasilnya adalah `null`. Kemudian, `int? semester` digunakan untuk membuat variabel semester yang juga dapat menyimpan nilai integer atau `null`, sedangkan `int.tryParse('4')` berfungsi mengubah teks `'4'` menjadi angka 4. Pada bagian `print(age ?? 18)`, program akan menampilkan nilai age jika tersedia. Namun, karena age bernilai `null`, program menggunakan angka 18 sebagai nilai pengganti. Sementara itu, `print(semester ?? 1)` menampilkan angka 4 karena variabel semester sudah memiliki nilai sehingga tidak memerlukan nilai pengganti.
 
-##  code snipet 2
+### code snipet 2
 Operator ??=
 ```dart
 void main() {
@@ -64,7 +64,7 @@ Hasil: 50 dan 25.
 
 Pada kode tersebut, `void main()` merupakan fungsi utama yang menjalankan seluruh perintah program. Selanjutnya, `int? stock = null` digunakan untuk membuat variabel stock dengan nilai awal `null`, sedangkan `int? quantity = 25` membuat variabel quantity dengan nilai awal 25. Perintah `stock ??= 50` digunakan untuk memberikan nilai 50 kepada variabel stock karena sebelumnya bernilai `null`. Sementara itu, `quantity ??= 10` tidak mengubah nilai quantity karena variabel tersebut sudah memiliki nilai 25. Terakhir, `print(stock)` digunakan untuk menampilkan nilai stock, yaitu 50, dan `print(quantity)` digunakan untuk menampilkan nilai quantity, yaitu 25.
 
-##  code snipet 3
+### code snipet 3
 Operator ?.
 ```dart
 String? food = 'Noodles';
@@ -81,7 +81,7 @@ Hasil: Nooodles dan null
 
 Pada kode tersebut, `String? food = 'Noodles'` digunakan untuk membuat variabel food bertipe String yang dapat menyimpan teks atau `null`, dengan nilai awal Noodles. Selanjutnya, `String? drink` digunakan untuk membuat variabel drink yang juga dapat menyimpan teks atau `null`. Karena belum diberikan nilai, variabel drink secara otomatis bernilai `null`. Kemudian, `void main()` merupakan fungsi utama yang menjalankan program. Perintah `print(food?.toUpperCase())` digunakan untuk menampilkan isi variabel food dalam huruf kapital karena metode `toUpperCase()` berfungsi mengubah seluruh huruf menjadi huruf besar. Sementara itu, `print(drink?.toUpperCase())` mencoba mengubah isi variabel drink menjadi huruf kapital, tetapi karena nilainya `null`, hasil yang ditampilkan juga `null`.
 
-##  code snipet 4
+### code snipet 4
 Menggabungkan ?. dan ??
 ```dart
 String? username;
@@ -97,7 +97,7 @@ Hasil: 5
 
 Pada kode tersebut, `String? username` digunakan untuk membuat variabel username yang dapat menyimpan teks atau `null`. Selanjutnya, `int total` membuat variabel total dengan tipe data integer untuk menyimpan hasil perhitungan. Perintah `username?.length` digunakan untuk menghitung jumlah karakter pada variabel username jika memiliki nilai. Namun, karena username masih bernilai `null`, operator `?? 5` memberikan nilai pengganti berupa angka 5. Terakhir, `print(total)` digunakan untuk menampilkan hasil akhir dari variabel total, yaitu 5.
 
-##  code snipet 5
+### code snipet 5
 Operator ?[]
 ```dart
 List<String>? animals = ['Cat', 'Rabbit', 'Bird'];
