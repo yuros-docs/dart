@@ -1,8 +1,8 @@
 ---
-date: 2026-12-24 09:00:00 +0700
+date: 2026-12-27T09:00:00 +0700
 title: Dart Factory Constructor
 group: Dart
-sort: 1
+sorts: Programming
 terms: Progamming
 owner: Arleska Nur Aprily
 description: Pengertian, contoh, keamanan, dan penggunaan factory constructor pada Dart
@@ -317,7 +317,7 @@ void main() {
 ## Technical Summary
 Factory tidak wajib membuat objek baru, ia dapat mengembalikan objek lama atau objek subclass. Krena belum ada objek saat dijalankan, factory tidak dapat mengakses `this`. Cache yang tidak pernah dikosongkan akan terus bertambah besar.
 
-## Specification
+## Spesification
 | Aspek | Keterangan |
 |---|---|
 | Bahasa | Dart |
@@ -325,7 +325,7 @@ Factory tidak wajib membuat objek baru, ia dapat mengembalikan objek lama atau o
 | Nilai kembalian | OBjek dari kelas tersebut atau subtipenya |
 | Bentuk | `factory NamaKelas(...)` atau `factory NamaKelas.nama(...)` |
 
-## Compatibility 
+## Compability 
 | Teknologi | Dukungan | Keterangan |
 |---|---|---|
 | Dart (aplikasi native dan web | Ya | Fitur bawaan bahasa |
@@ -335,8 +335,4 @@ Factory tidak wajib membuat objek baru, ia dapat mengembalikan objek lama atau o
 | C# | Konsep serupa | static factory method |
 
 ## Reference
-
-Dart. (n.d.).*Constructors*.Retrived December 27,26,from https://dart.dev/language/constructors
 W3Schools. (n.d.).*Dartfactoryconstructors*.Retrived December 27, 2026,from https://www.w3schools.com/dart/dart_factory_constructorts.php
-
----
