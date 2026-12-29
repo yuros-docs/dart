@@ -300,7 +300,9 @@ void main() {
 
 ## Compability
 
----
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
-W3Schools. (nd). Daftar akses Dart . W3Schools. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/dart/dart_lists_access.php
+W3Schools. (n.d.). *Dart access list items*. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/dart/dart_lists_access.php
