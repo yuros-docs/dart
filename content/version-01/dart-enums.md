@@ -1,37 +1,37 @@
 ---
-date: 2026-12-29
+date: 2026-12-28T09:00:00+07:00
 title: "dart enums"
-group: "Dart"
+group: "dart"
 sorts: 63
 terms: "programming"
 owner: Susilawati
 description: "Pengertian dan cara penggunaan Enums pada bahasa pemrograman Dart."
 ---
 
-# General
-## 1. Pengertian Dart Enums
+## General
+### 1. Pengertian Dart Enums
 `Enum` (singkatan dari *enumeration*) adalah tipe data di Dart yang memiliki daftar nilai tetap. Menggunakan `enum` saat suatu nilai hanya boleh berupa salah satu dari beberapa pilihan yang sudah diketahui, seperti hari dalam seminggu, ukuran kaus, atau level dalam permainan.
 `Enum` dibuat dengan kata kunci `enum`, dan setiap nilainya dipisahkan dengan koma. Nilai `enum` diambil dengan menulis nama enum, titik, lalu nama nilainya (contoh: `Level.medium`). Variabel bertipe `Level` hanya bisa menyimpan salah satu dari nilai tersebut.
 
-## 2. `name` dan `index`
+### 2. `name` dan `index`
 Setiap nilai `enum` memiliki dua properti bawaan:
 - `name`: nama nilai dalam bentuk teks (*string*).
 - `index`: posisi urutan nilai di dalam `enum`, dimulai dari `0`.
 
-## 3. Perulangan dan Perbandingan Enum
+### 3. Perulangan dan Perbandingan Enum
 Properti `values` berisi daftar semua nilai dalam `enum` sesuai urutan penulisannya. Selain itu, nilai `enum` juga dapat dibandingkan menggunakan operator `==`.
 
-## 4. Enums dalam `switch`
+### 4. Enums dalam `switch`
 `Enum` sangat cocok digunakan bersama pernyataan `switch`. Di Dart, `switch` akan memeriksa apakah setiap nilai `enum` sudah ditangani. Jika ada nilai yang terlewat, Dart akan menampilkan *error* sehingga memudahkan saat menambahkan nilai baru di kemudian hari.
 
-## 5. Enhanced Enums
+### 5. Enhanced Enums
 `Enum` juga dapat memiliki *field*, *constructor*, dan *method*—fitur ini disebut **Enhanced Enum**. Aturannya:
 - *Field* harus menggunakan `final`.
 - *Constructor* biasanya ditulis sebagai `const`.
 - Setelah nilai terakhir, gunakan titik koma (`;`), bukan koma.
 - `Enhanced Enum` juga bisa memiliki beberapa *field* dan *getter*, tetapi kita tidak bisa membuat nilai `enum` baru menggunakan *constructor*.
 
-# Attributes
+## Attributes
 - `enum`: kata kunci untuk membuat tipe enumerasi.
 - `name`: menampilkan nama nilai sebagai *string*.
 - `index`: menampilkan posisi urutan nilai (dimulai dari `0`).
@@ -40,8 +40,8 @@ Properti `values` berisi daftar semua nilai dalam `enum` sesuai urutan penulisan
 - `switch`: percabangan yang memeriksa seluruh nilai `enum`.
 - `final` dan `const`: digunakan pada `Enhanced Enum` untuk *field* dan *constructor*.
 
-# Example
-## 1. Contoh Membuat dan Menggunakan Enum
+## Example
+### code snipet 1: Membuat dan Menggunakan Enum
 ```dart
 enum Level { low, medium, high }
 void main() {
@@ -55,7 +55,7 @@ Level.medium
 ```
 **Penjelasan:** Membuat `enum` `Level` dengan tiga pilihan nilai (`low`, `medium`, `high`), lalu menyimpan `Level.medium` ke dalam variabel `myLevel` dan menampilkannya.
 
-## 2. Contoh Mengakses `name` dan `index`
+### 2. code snipet 2: Mengakses `name` dan `index`
 ```dart
 enum Size { small, medium, large }
 
@@ -72,7 +72,7 @@ large
 ```
 **Penjelasan:** `shirt.name` menampilkan teks `large`, sedangkan `shirt.index` menampilkan `2` karena posisi dihitung mulai dari `0`.
 
-## 3. Contoh Perulangan dengan `values` dan Perbandingan `==`
+### code snipet 3: Perulangan dengan `values` dan Perbandingan `==`
 ```dart
 enum Day { monday, tuesday, wednesday, thursday, friday }
 
@@ -100,7 +100,7 @@ It is almost the weekend!
 ```
 **Penjelasan:** `Day.values` menampilkan jumlah dan seluruh daftar nilai `Day` beserta indeksnya, sementara operator `==` membandingkan apakah `today` sama dengan `Day.friday`.
 
-## 4. Contoh Enums dalam `switch`
+### code snipet 4: Enums dalam `switch`
 ```dart
 enum TrafficLight { red, yellow, green }
 
@@ -122,7 +122,7 @@ Get ready
 ```
 **Penjelasan:** Pernyataan `switch` menangani setiap nilai dari `TrafficLight`. Karena `light` bernilai `TrafficLight.yellow`, output yang tampil adalah `Get ready`.
 
-## 5. Contoh Enhanced Enum
+### code snipet 5: Enhanced Enum
 ```dart
 enum Planet {
   mercury(0.38),
@@ -150,22 +150,22 @@ void main() {
 
 ---
 
-# Security and Privacy
+## Security and Privacy
 Penggunaan `enum` meningkatkan keamanan tipe data (*type safety*) karena membatasi nilai variabel hanya pada pilihan yang sudah ditentukan. Pada `switch`, Dart juga memeriksa secara menyeluruh dan menampilkan *error* apabila ada nilai `enum` yang belum ditangani.
 
 ---
 
-# Technical Summary
+## Technical Summary
 `Enum` merepresentasikan daftar nilai tetap dengan dukungan properti bawaan (`name`, `index`, `values`), pemeriksaan menyeluruh di `switch`, serta dukungan *field*, *constructor*, *method*, dan *getter* melalui `Enhanced Enum`.
 
 ---
 
-# Compatibility
+## Compability
 Didukung pada bahasa pemrograman **Dart** dan *framework* **Flutter** untuk pengembangan aplikasi *mobile*, *web*, dan *desktop*.
 
 ---
 
-# Referensi
+## Referensi
 W3Schools. (n.d.). Dart Enums. Retrieved December 28, 2026, from https://www.w3schools.com/dart/dart_enums.php
 
 ---
