@@ -115,7 +115,9 @@ Akses elemen menggunakan indeks yang dimulai dari 0. Indeks di luar jangkauan me
 
 ## Compability
 
----
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 
