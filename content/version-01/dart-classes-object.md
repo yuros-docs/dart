@@ -5,7 +5,7 @@ group: 3C
 sorts: 1
 terms: "programing"
 owner: Alifia Bunga Humaira
-description: "content description"
+description: "Membuat class dan object di Dart"
 ---
 
 ## General
@@ -100,19 +100,21 @@ void main() {
 ```
 
 ## Security and Privacy
-tidak ada
+Gunakan `_` untuk membatasi akses dari library lain. Jangan mencetak data pribadi ke log tanpa perlu.
 
 ## Technical Summary
-tidak ada
-
+Setiap object adalah instance dari sebuah class.
 
 ## Spesifications
 
-tidak ada
+Contoh memakai Dart 3.
 
 ## Compability
 
-tidak ada
+| Teknologi | Keterangan |
+|-----------|------------|
+| Flutter | Widget dibuat sebagai class |
+| Dart 3 | Null safety wajib |
 
 ## Reference
 list of reference for documentation compilation, Use APA Style of citation
