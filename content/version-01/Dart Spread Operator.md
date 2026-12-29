@@ -1,8 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-24T09:00:00+07:00
 title: "Dart Spread Operator"
 group: "Dart"
-sorts: 3
+sorts: 41
 terms: "programing"
 owner: Shanaya Maudy Ayunda 
 description: "Dokumentasi sederhana tentang penggunaan spread operator untuk memasukkan isi koleksi ke koleksi lain."
@@ -172,13 +172,17 @@ Spread operator hanya memasukkan isi koleksi ke koleksi lain. Operator ini tidak
 - Pada Map, key yang sama menggunakan nilai dari kemunculan terakhir.
 - `...?` digunakan untuk koleksi yang mungkin bernilai null.
 
+## Spesifications
+
+None
+
 ## Compability
 
 Spread operator merupakan bagian dari bahasa Dart dan dapat digunakan pada List, Set, dan Map. Null-aware spread (`...?`) digunakan ketika koleksi yang disebarkan mungkin bernilai null.
 
 ## Reference
 
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/dart/dart_spread.php
 
 
 
