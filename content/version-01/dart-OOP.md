@@ -5,7 +5,7 @@ group: "3C"
 sorts: 1
 terms: "programing"
 owner: Alifia Bunga Humaira
-description: "content description"
+description: "Konsep pemrograman berorientasi objek di Dart"
 ---
 
 ## General
@@ -114,21 +114,24 @@ void main() {
 ```
 
 ## Security and Privacy
-
-tidak ada
+Privasi `_` berlaku per library, bukan per class, dan bukan fitur enkripsi. Jangan menyimpan kata sandi atau kunci rahasia langsung di dalam kode.
 
 ## Technical Summary
-tidak ada
+Dart memakai class dengan pewarisan tunggal. Kemampuan dari beberapa sumber dapat digabung lewat mixin.
 
 ## Spesifications
-
-tidak ada
+memakai Dart 3
 
 ## Compability
 
-tidak ada
+| Teknologi | Keterangan |
+|-----------|------------|
+| flutter | Memakai bahasa Dart, widget dibuat sebagai class
+| Dart 3 | Mendukung class modifier seperti `interface` |
+| Dart versi sebelum 3 | Belum mendukung abstract interface class |
 
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
-- ref 1: W3School. *Dart OOP* dan *Dart Classes/Objek* (https://www.w3schools.com/dart/dart_oop.php)
+- ref 1: Dart. (n.d.-a). Classes. https://dart.dev/language/classes
+- ref 2: Dart. (n.d.-b). Mixins. https://dart.dev/language/mixins
