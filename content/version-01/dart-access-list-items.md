@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T21:23:00+07:00
-title: Dart Access List Items
-group: Dart
+title: "Dart Access List Items"
+group: "Dart"
 sorts: 32
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Accessing and searching items in a Dart list
+description: "Accessing and searching items in a Dart list"
 ---
 
 ## General
