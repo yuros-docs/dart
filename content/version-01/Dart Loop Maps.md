@@ -165,6 +165,10 @@ Budi mengambil jurusan Sistem Informasi
 
 ## Security and Privacy
 
+Perulangan pada Map dapat digunakan untuk menampilkan data berdasarkan key dan value. Karena itu, perlu diperhatikan data apa saja yang ditampilkan melalui perulangan. Jika Map berisi informasi pribadi, seperti alamat email, nomor telepon, atau data pengguna lainnya, pastikan informasi tersebut hanya ditampilkan kepada pihak yang memiliki izin.
+
+Penggunaan null check operator (`!`) juga perlu diperhatikan. Operator ini sebaiknya digunakan ketika kita yakin bahwa nilai yang diakses tidak bernilai null agar tidak menimbulkan error saat program dijalankan.
+
 ## Technical Summary
 
 - `.keys` mengambil semua key.
@@ -172,6 +176,10 @@ Budi mengambil jurusan Sistem Informasi
 - `.entries` mengambil key dan value sekaligus.
 - `forEach()` menjalankan fungsi untuk setiap pasangan data.
 - `for-in` cocok jika kita membutuhkan kontrol seperti `break` dan `continue`.
+
+## Specification
+
+None
 
 ## Compability
 
