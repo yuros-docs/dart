@@ -152,6 +152,12 @@ void main() {
 
 ## Security and Privacy
 
+Collection if dan collection for dapat digunakan untuk memasukkan data ke dalam List, Set, atau Map berdasarkan kondisi tertentu. Fitur ini dapat membantu mengatur data yang ingin ditampilkan, tetapi tidak secara otomatis melindungi informasi pribadi.Jika digunakan untuk menampilkan data pengguna, pastikan kondisi yang dibuat sudah sesuai agar informasi yang bersifat pribadi tidak ikut dimasukkan atau ditampilkan kepada pihak yang tidak berwenang.
+
+## Specification
+
+None
+
 ## Technical Summary
 - Collection if menambahkan item berdasarkan kondisi.
 - Collection if dapat menggunakan `else` untuk memilih item lain.
