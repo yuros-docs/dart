@@ -1,8 +1,8 @@
 ---
-date: 2026-12-27
+date: 2026-12-24T09:00:00+07:00
 title: "Dart Collection If and For"
 group: "Dart"
-sorts: 2
+sorts: 40
 terms: "programing"
 owner: Shanaya Maudy Ayunda
 description: "Dokumentasi sederhana tentang penggunaan if dan for langsung di dalam collection literal Dart."
@@ -152,16 +152,35 @@ void main() {
 
 ## Security and Privacy
 
+Collection if dan collection for dapat digunakan untuk memasukkan data ke dalam List, Set, atau Map berdasarkan kondisi tertentu. Fitur ini dapat membantu mengatur data yang ingin ditampilkan, tetapi tidak secara otomatis melindungi informasi pribadi.Jika digunakan untuk menampilkan data pengguna, pastikan kondisi yang dibuat sudah sesuai agar informasi yang bersifat pribadi tidak ikut dimasukkan atau ditampilkan kepada pihak yang tidak berwenang.
+
 ## Technical Summary
 - Collection if menambahkan item berdasarkan kondisi.
 - Collection if dapat menggunakan `else` untuk memilih item lain.
 - Collection for menghasilkan item dari setiap putaran perulangan.
 - `if` dapat digabungkan dengan `for` untuk menyaring data.
 - Fitur ini dapat digunakan pada List, Set, dan Map.
+
+## Specification
+
+None
+
+## Compatibility
+
+Collection if dan collection for merupakan fitur dalam bahasa Dart yang dapat digunakan bersama berbagai jenis collection, seperti List, Set, dan Map. Fitur ini juga dapat diterapkan dalam pengembangan aplikasi menggunakan Flutter, terutama ketika ingin menampilkan atau menyusun beberapa widget berdasarkan kondisi dan perulangan.
+
+| Teknologi atau Fitur | Hubungan dengan Collection If and For |
+| --- | --- |
+| Dart | Menjadi bahasa yang menyediakan fitur collection if dan collection for. |
+| List | Digunakan untuk menyimpan beberapa data secara berurutan dengan collection if dan collection for. |
+| Set | Memungkinkan penambahan data berdasarkan kondisi atau perulangan tanpa menyimpan elemen duplikat. |
+| Map | Dapat digunakan untuk menyusun data dalam bentuk pasangan key dan value. |
+| Flutter | Collection if dan collection for dapat digunakan untuk menyusun daftar widget secara dinamis. |
+| Null Safety | Membantu menangani kemungkinan nilai null ketika fitur collection digunakan bersama tipe data nullable. |
   
 ## Reference
 
 list of reference for documentation compilation, Use APA Style of citation
-W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/ 
+W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/dart/dart_collection_if_for.php
 
 
