@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28 09:00:00+ 07:00
+date: 2026-12-29
 title: "Dart Generics"
 group: "Dart"
-sorts: 26
+sorts: 64
 terms: "programming"
 owner: Susilawati
 description: "Pengertian dan cara penggunaan Generics pada bahasa pemrograman Dart."
