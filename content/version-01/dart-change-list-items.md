@@ -1,11 +1,11 @@
 ---
-date: 28-12-2026
-title: Dart Change List Items
-group: Dart
+date: 2026-12-28T20:38:00+07:00
+title: "Dart Change List Items"
+group: "Dart"
 sorts: 33
-terms: programing
+terms: "programing"
 owner: Alisa Andini Berliana Fitri
-description: Changing, adding, inserting and removing items in a Dart list
+description: "Changing, adding, inserting and removing items in a Dart list"
 ---
 
 ## General
