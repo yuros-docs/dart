@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Dart Static Members"
 group: "Dart"
 sorts: 1
@@ -93,4 +93,4 @@ Anggota `static` diinisialisasi saat dibutuhkan dan dibagikan di seluruh instanc
 | Akses langsung ke instance member | Tidak didukung | Tidak didukung | Butuh objek terlebih dahulu |
 
 ## Reference
-Dart Static Members. W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/dart/dart_static.php
+Dart Static Members. (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/dart/dart_static.php
