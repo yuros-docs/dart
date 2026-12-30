@@ -80,7 +80,7 @@ void main() {
     saldo -= hargaPulsa;
   }
 
-  print('Sisa saldo: Rp$saldo'); // Sisa saldo: Rp75000
+  print('Sisa saldo: Rp75000
 }
 ```
 ## Security and Privacy
