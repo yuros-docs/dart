@@ -31,6 +31,7 @@ Berikut sintaks dasar *constructor* pada Dart:
 - Default & Named Parameter: ClassName({this.nama = 'Tanpa Nama', this.umur = 0});
 
 **Code snipet 1**
+
 Constructor dasar dengan shorthand parameter untuk mengisi properti name dan age:
 ```
 class Person {
@@ -47,6 +48,7 @@ void main() {
 
 ```
 **Code snipet 2**
+
 Constructor yang punya blok kode di dalamnya untuk mencetak pesan saat objek dibuat:
 
 ```
@@ -64,6 +66,7 @@ void main() {
 
 ```
 **Code snipet 3**
+
 Constructor dengan named parameter dan nilai default:
 
 ```
@@ -81,6 +84,7 @@ void main() {
 
 ```
 **Code snipet 4**
+
 Constructor dengan parameter opsional posisional memakai tanda kurung siku ([]):
 
 ```
@@ -99,6 +103,7 @@ void main() {
 }
 ```
 **Code snipet 5**
+
 Constant constructor (const) supaya nilai properti objek nggak bisa diubah setelah dibuat:
 
 ```
@@ -122,9 +127,7 @@ void main() {
 
 ## Technical Summary
 - Constructor tidak mengembalikan nilai (no return type) dan namanya wajib sama dengan nama class.
-
 - Shorthand this.field di daftar parameter bikin penulisan kode jauh lebih ringkas.
-
 - Constructor tidak otomatis diwariskan ke subclass; kalau butuh memanggil milik parent class, gunakan super(...).
 
 ## Spesifications
