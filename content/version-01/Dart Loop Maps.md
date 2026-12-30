@@ -179,11 +179,20 @@ Penggunaan null check operator (`!`) juga perlu diperhatikan. Operator ini sebai
 
 ## Spesifications
 
-None
+| Spesifikasi | Keterangan |
+| --- | --- |
+| Bahasa | Dart |
+| Fitur | Perulangan Map |
+| Sintaks | `for (var e in map.entries)` atau `map.forEach((k, v) {})` |
+| Urutan | Map literal mengikuti urutan data dimasukkan |
 
 ## Compability
 
-Perulangan Map merupakan fitur bahasa Dart dan dapat digunakan bersama tipe data `Map`, termasuk dalam proyek Dart dan Flutter.
+| Teknologi | Dukungan | Keterangan |
+| --- | --- | --- |
+| `for-in` | Didukung | Dapat memakai `break` dan `continue` |
+| `forEach()` | Didukung | Tidak mendukung `break` |
+| Flutter | Didukung | Fitur bawaan bahasa Dart |
 
 ## Reference
 
