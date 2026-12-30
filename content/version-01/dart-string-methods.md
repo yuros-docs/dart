@@ -17,7 +17,7 @@ Setiap method memiliki kegunaan yang berbeda, seperti mengubah huruf menjadi kap
 Untuk menggunakan string method, kita cukup menambahkan tanda titik (.) setelah variabel atau nilai string, kemudian menuliskan nama method yang ingin digunakan.
 
 Perlu diketahui bahwa string method tidak mengubah isi string aslinya. Sebaliknya, method akan menghasilkan nilai baru dari proses yang dilakukan.
-### 1. Mengubah Huruf Menjadi Kapital dan Kecil
+### 1 - Mengubah Huruf Menjadi Kapital dan Kecil
 Dart menyediakan dua method yang bisa digunakan untuk mengubah bentuk huruf dalam sebuah string, yaitu:
 
 toUpperCase() digunakan untuk mengubah seluruh huruf menjadi huruf kapital.
@@ -36,7 +36,7 @@ void main() {
 Pada contoh tersebut, toUpperCase() mengubah semua huruf menjadi kapital, sedangkan toLowerCase() mengubahnya menjadi huruf kecil.
 
 Sementara itu, nilai variabel teks tetap seperti semula karena method tersebut tidak mengubah string aslinya.
-### 2. Mencari Teks di Dalam String
+### 2 - Mencari Teks di Dalam String
 Dart memiliki beberapa method yang bisa digunakan untuk memeriksa keberadaan teks atau karakter tertentu dalam sebuah string.
 
 Beberapa method yang sering digunakan adalah:
@@ -85,7 +85,7 @@ void main() {
 Perlu diperhatikan bahwa pencarian string di Dart bersifat case-sensitive. Artinya, huruf kapital dan huruf kecil dianggap berbeda.
 
 Contohnya, Dart tidak sama dengan dart.
-### 3. Mengambil Sebagian String
+### 3 - Mengambil Sebagian String
 Method substring() digunakan untuk mengambil sebagian teks dari sebuah string berdasarkan posisi indeks tertentu.
 
 Penulisannya menggunakan dua parameter, yaitu indeks awal (start) dan indeks akhir (end).
@@ -108,7 +108,7 @@ void main() {
 substring(0, 7) mengambil karakter dari indeks 0 sampai sebelum indeks 7.
 
 substring(8) mengambil teks mulai dari indeks 8 sampai akhir string.
-### 4. Mengganti, Memisahkan, dan Menghapus Spasi pada String
+### 4 - Mengganti, Memisahkan, dan Menghapus Spasi pada String
 Dart juga menyediakan beberapa method untuk mengolah isi string, seperti mengganti kata, memisahkan teks, dan menghilangkan spasi yang tidak diperlukan.
 
 A. replaceAll()
@@ -153,7 +153,7 @@ void main() {
   print('Sesudah: [${nama.trim()}]');
 }
 Dari contoh tersebut, trim() menghilangkan spasi di bagian depan dan belakang teks tanpa menghapus spasi yang berada di antara kata.
-### 5. Menambahkan Karakter pada String (Padding)
+### 5 - Menambahkan Karakter pada String (Padding)
 Dart menyediakan method padLeft() dan padRight() untuk menambahkan karakter pada bagian awal atau akhir sebuah string hingga mencapai panjang yang ditentukan.
 
 A. padLeft()
@@ -208,7 +208,7 @@ padLeft(): Menambahkan karakter pada bagian kiri string.
 
 padRight(): Menambahkan karakter pada bagian kanan string.
 
-## Example Dart String Method
+## Example
 ### Code Snippet 1 - Mengubah nama menjadi huruf kapital dan kecil 
 dart
 
@@ -310,20 +310,16 @@ Dart String Methods memiliki beberapa spesifikasi, yaitu:
 - String Padding: Menggunakan padLeft() dan padRight() untuk menambahkan karakter pada bagian kiri atau kanan string.
 - Immutability: String tidak dapat diubah secara langsung. Setiap proses manipulasi akan menghasilkan string baru.
 
-## Compatibility
-Dart String Methods dapat digunakan pada berbagai platform yang mendukung bahasa pemrograman Dart karena method tersebut merupakan bagian dari library bawaan dart:core.
-1. Dart SDK
-String Methods tersedia secara langsung dalam Dart SDK sehingga tidak perlu menginstal package tambahan untuk menggunakannya.
-2. Flutter
-Dart String Methods dapat digunakan dalam pengembangan aplikasi Flutter, baik untuk mengolah teks, memproses input pengguna, maupun menampilkan informasi.
-3. Web
-Dart String Methods dapat digunakan dalam aplikasi Dart yang dijalankan pada browser melalui proses kompilasi ke JavaScript atau WebAssembly.
-4. Android dan iOS
-String Methods dapat digunakan dalam aplikasi mobile berbasis Dart, termasuk aplikasi yang dibuat menggunakan Flutter untuk Android dan iOS.
-5. Desktop
-Dart String Methods juga dapat digunakan dalam aplikasi desktop yang dikembangkan menggunakan Dart atau Flutter pada sistem operasi Windows, Linux, dan macOS.
-6. Platform Lain
-Karena termasuk bagian dari library inti Dart, String Methods dapat digunakan pada berbagai lingkungan yang mendukung Dart, tanpa bergantung pada package eksternal.
+## ## Compatibility
+
+Dart String Methods dapat digunakan pada berbagai platform yang mendukung bahasa pemrograman Dart karena method tersebut merupakan bagian dari library bawaan `dart:core`.
+|---|---|---|
+| 1. | Dart SDK | String Methods tersedia secara langsung dalam Dart SDK sehingga tidak perlu menginstal package tambahan untuk menggunakannya. |
+| 2. | Flutter | Dart String Methods dapat digunakan dalam pengembangan aplikasi Flutter, baik untuk mengolah teks, memproses input pengguna, maupun menampilkan informasi. |
+| 3. | Web | Dart String Methods dapat digunakan dalam aplikasi Dart yang dijalankan pada browser melalui proses kompilasi ke JavaScript atau WebAssembly. |
+| 4. | Android dan iOS | String Methods dapat digunakan dalam aplikasi mobile berbasis Dart, termasuk aplikasi yang dibuat menggunakan Flutter untuk Android dan iOS. |
+| 5. | Desktop | Dart String Methods juga dapat digunakan dalam aplikasi desktop yang dikembangkan menggunakan Dart atau Flutter pada sistem operasi Windows, Linux, dan macOS. |
+| 6. | Platform Lain | Karena termasuk bagian dari library inti Dart, String Methods dapat digunakan pada berbagai lingkungan yang mendukung Dart, tanpa bergantung pada package eksternal. |
 
 ## Reference
 Dart. (n.d.). String class. Dart API. https://api.dart.dev/dart-core/String-class.html
