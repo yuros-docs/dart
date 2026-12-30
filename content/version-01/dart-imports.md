@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27T09:00:00+07:00
-title: "Dart Imports"
-group: "Dart Libraries"
+title: "dart imports"
+group: "dart libraries"
 sorts: 2
 terms: "programming"
-owner: Laras Kinanthi Annanto
-description: "Cara mengimpor library di Dart"
+owner: laras kinanthi annanto
+description: "cara mengimpor library di dart"
 ---
 
 ## General
