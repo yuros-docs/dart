@@ -106,7 +106,13 @@ memakai stdin.readLineSync() dari library dart:io untuk membaca satu baris ketik
 Dart User Input tidak memiliki spesifikasi teknis khusus karena penggunaannya bergantung pada kebutuhan program. Fitur input dapat diterapkan sesuai jenis data yang ingin dimasukkan oleh pengguna.
 
 ## Compability
-Bisa dijalankan di terminal Windows, macOS, dan Linux yang sudah terpasang Dart SDK
+
+| Teknologi | Compatibility |
+|---|---|
+| Windows | Didukung dengan Dart SDK. |
+| macOS | Didukung dengan Dart SDK. |
+| Linux | Didukung dengan Dart SDK. |
 
 ## Reference
+
 - W3Schools. (n.d.). *Dart user input*. https://www.w3schools.com/dart/dart_user_input.php
