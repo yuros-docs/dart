@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27T09:00:00+07:00
-title: "Dart Packages"
-group: "Dart Libraries"
+title: "dart packages"
+group: "dart libraries"
 sorts: 2
 terms: "programming"
-owner: Laras Kinanthi Annanto
-description: "Cara memakai package di Dart"
+owner: laras Kinanthi Annanto
+description: "cara memakai package di Dart"
 ---
 
 ## General
