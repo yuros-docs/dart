@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29
+date: 2026-12-24T09:00:00+07:00.
 title: "Dart Interfaces"
 group: "Dart"
 sorts: 60
-terms: "programing"
+terms: "Programing"
 owner: "Mutia Irzaini Rahma"
 description: "Dokumentasi lengkap mengenai penggunaan Interface dalam bahasa pemrograman Dart untuk mendefinisikan kontrak kelas menggunakan kata kunci implements."
 ---
