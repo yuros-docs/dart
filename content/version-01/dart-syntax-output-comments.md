@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-26T14:00:00+0700 
-Title: "Dart Syntax, Output dan Comments"
-Group: "Dart" 
-Sorts: 3
-Terms: "Programming" 
-Owner: Aulia Hersyafira Harahap
-Description: "Penjelasan singkat mengenai Dart Syntax, Dart Output, Dart Comments."
+date: 2026-12-26T14:00:00+0700 
+title: "Dart Syntax, Output dan Comments"
+group: "Dart" 
+sorts: 3
+terms: "Programming" 
+owner: Aulia Hersyafira Harahap
+description: "Penjelasan singkat mengenai Dart Syntax, Dart Output, Dart Comments."
 ---
 
 ## General
@@ -26,7 +26,8 @@ Dart adalah bahasa pemrograman open-source berorientasi objek yang dikembangkan 
 | /* */ | komentar banyak baris |
 | /// | komentar dokumentasi |
 
-## Example:
+## Example
+
 1. Struktur dasar program: 
 ```
 void main() {
@@ -73,7 +74,7 @@ Fungsi `print()` pada Dart digunakan untuk menampilkan output, sehingga programm
 ## Technical Summary
 Setiap pernyataan Dart wajib diakhiri titik koma, jika tidak program gagal dijalankan. Spasi dan baris kosong tambahan tidak berpengaruh. Fungsi print() hanya menerima satu nilai, sehingga beberapa teks perlu digabung dengan + atau interpolasi. Komentar tidak mengubah jalannya program. 
 
-## Specifications
+## Spesifications
 Sumber yang digunakan tidak mencantumkan spesifikasi versi atau perangkat tertentu. Secara teknis, program Dart memerlukan fungsi main() sebagai titik awal, dan library dart:io perlu diimpor jika menggunakan stdout.write(). 
 
 ## Compability
@@ -85,7 +86,7 @@ Sumber yang digunakan tidak mencantumkan spesifikasi versi atau perangkat terten
 | Server | untuk API dan layanan lain | 
 | Command line | untuk membuat *command-line tools* |
 
-### **Reference**
+## Reference
 [RevoU. (n.d.). *Dart.*](https://www.revou.co/id/kosakata/dart)
 
 [W3Schools. (n.d.). *Dart comments.*](https://www.w3schools.com/dart/dart_comments.php)
