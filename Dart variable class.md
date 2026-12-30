@@ -26,7 +26,7 @@ Ada beberapa hal yang bisa diperhatikan dalam penggunaan operator dart variable;
 ###  code snipet 1
 
 Menghitung total belanja
-
+```
 void main() {
   const hargaKopi = 18000;
   var jumlah = 3;
@@ -34,11 +34,11 @@ void main() {
 
   print('Total: Rp$total'); // Total: Rp54000
 }
-
+```
 ###  code snipet 2
 
 Mengubah skor permainan
-
+```
 void main() {
   var skor = 0;
   skor += 10;
@@ -46,32 +46,32 @@ void main() {
 
   print('Skor akhir: $skor'); // Skor akhir: 15
 }
-
+```
 ###  code snipet 3
 
 Menentukan kelulusan
-
+```
 void main() {
   double nilai = 82.5;
   bool lulus = nilai >= 75;
 
   print('Lulus: $lulus'); // Lulus: true
 }
-
+```
 ###  code snipet 4
 
 Menangani data yang belum diisi
-
+```
 void main() {
   String? namaPanggilan;
 
   print(namaPanggilan ?? 'Tamu'); // Tamu
 }
-
+```
 ###  code snipet 5
 
 mengitung sisa saldo
-
+```
 void main() {
   var saldo = 100000;
   const hargaPulsa = 25000;
@@ -82,7 +82,7 @@ void main() {
 
   print('Sisa saldo: Rp$saldo'); // Sisa saldo: Rp75000
 }
-
+```
 ## Security and Privacy
 
 Demi keamanan, jangan simpan rahasia di kode aplikasi atau mencetaknya ke log, jangan selalu mengandalkan `_` dan `final` sebagai pelindung data, tetapi gunakanlah `const` atau `List.unmodifiable()` untuk membuat daftar tetap, dan periksa input pengguna sebelum memakainya.
