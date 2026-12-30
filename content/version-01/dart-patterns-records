@@ -1,23 +1,19 @@
-| Properti | Nilai |
-| :--- | :--- |
-| date | 2026-12-24T09:00:00+07:00 |
-| title | Dart records, dan patterns |
-| group | 3C |
-| sorts | 66, 67 |
-| terms | programming |
-| owner | Sabrina Aulia Hafazah |
-| description | Dokumentasi penjelasan dart records dan patterns |
-
+---
+date: 2026-12-24T09:00:00+07:00
+title: "dart records, dart patterns"
+group: "3C"
+sorts: "66"
+terms: "programing"
+owner: "sabrina aulia hafazah"
+description: "dokumentasi penjelasan dart records dan patterns"
 ---
 
 ## General
-
 **1.Dart record** fitur dalam bahasa pemrogramana dart yang figunakan untuk mengelompokksn beberapa nilai menjadi satu kesatuan data. Setiap nilai yang terdapat di dalam record disebut sebagai field. Record dibuat dengan tanda kurung () dan setiap nilai dipisahka dengan tanda koma
 
 **2.Dart patterns** fitur yang digunakan untuk mencocokkan struktur atau bentuk suatu nilai (pattern matching) dan memisahkan nilai menjadi beberapa variabel. pattern bisa digunakan untuk memproses berbagai struktur data, seperti records, lists, maps, dan objects
 
 ## Attribute
-
 **Records** 
 
 -menggabungkan beberapa nilai menjadi satu kesatuan.
@@ -53,11 +49,10 @@
 -dapat digunakan pada perulangan for-in untuk mengambil data dari setiap elemen
 
 ## Example
-
 berikut contoh-contohnya 
 
 ###  code snipet 1 -- membuat dart record 
-
+```
       void main() {
        
         var car = ('Volvo', 2020, true);
@@ -65,9 +60,10 @@ berikut contoh-contohnya
         print(car);
 
     }
+```
 
 ###  code snipet 2 -- menggunakan named fields 
-
+```
       void main() {
         
         var person = (name: 'Liam', age: 30);
@@ -79,9 +75,10 @@ berikut contoh-contohnya
         print(person);
 
       }
+```
 
 ###  code snipet 3 -- destructuring record dengan patterns 
-
+```
       void main() {
         
         var car = ('Volvo', 2020);
@@ -97,9 +94,10 @@ berikut contoh-contohnya
         print('$name is $age years old');
 
       }
+```
 
 ###  code snipet 4 -- memisahkan element list dan map
-
+```
     void main() {
   
         var scores = [90, 75, 60];
@@ -117,9 +115,10 @@ berikut contoh-contohnya
         print(others);
 
       }
+```
 
 ###  code snipet 5 -- menggunakan if-case untuk mencocokan data 
-
+```
       void main() {
         
         var point = [3, 5];
@@ -143,9 +142,9 @@ berikut contoh-contohnya
         }
 
       }
+```
 
 ## Security and Privacy
-
 - Hindari menampilkan informasi pribadi atau data sensitif secara langsung melalui print().
 
 - Pastikan data yang diterima dari sumber luar diperiksa sebelum digunakan.
@@ -157,7 +156,6 @@ berikut contoh-contohnya
 - Batasi penggunaan dan penampilan data sesuai kebutuhan program.
 
 ## Technical Summary
-
 Dart Records dan Patterns merupakan bagian dari fitur bahasa Dart yang membantu proses pengelompokan dan pengambilan data.
 
 - Records digunakan untuk menggabungkan beberapa nilai dalam satu struktur.
@@ -177,7 +175,6 @@ Dart Records dan Patterns merupakan bagian dari fitur bahasa Dart yang membantu 
 - if-case digunakan untuk menjalankan pemeriksaan berdasarkan pola tertentu.
 
 ## Spesifications
-
 -Bahasa pemrograman -	dart
 
 -Versi fitur - dart 3
@@ -199,14 +196,12 @@ wildcard - menggunakan _ untuk mengabaikan nilai
 -Tipe data yang didukung	Record, List, Map, dan Object
 
 ## Compability
-
 | Teknologi | Keterangan |
 | :--- | :--- |
 | Dart 3 | Mendukung Records dan Patterns sebagai fitur bawaan bahasa Dart. |
 | Flutter | Dapat menggunakan Records dan Patterns melalui bahasa Dart 3 pada proyek dengan versi software development kit yang sesuai. |
 
 ## Reference
-
 - W3Schools. (n.d.). Dart records. https://www.w3schools.com/dart/dart_records.php
 
 -W3Schools. (n.d.). Dart patterns. https://www.w3schools.com/dart/dart_patterns.php
