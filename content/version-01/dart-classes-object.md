@@ -23,8 +23,6 @@ Classes adalah template untuk membuat struktur data dan perilaku, sedangkan obje
 
 ## Example
 
-Conain of example of code
-
 ###  Class and object
 ```
 class Mahasiswa {
@@ -117,5 +115,5 @@ Contoh memakai Dart 3.
 | Dart 3 | Null safety wajib |
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-- ref 1: W3School. *Dart Classes and Object* (https://www.w3schools.com/dart/dart_classes.php)
+
+- ref 1: W3School. (n. d) *Dart Classes and Object* (https://www.w3schools.com/dart/dart_classes.php)
