@@ -138,7 +138,7 @@ Dart Functions, Dart Parameters, dan Dart Named Parameters termasuk pengembangan
 
 ## Compability
 
-| Platform | Keterangan Ringkas |
+| Platform | Keterangan |
 |---|---|
 | Flutter | Mendukung pengembangan aplikasi Dart. |
 | WebAssembly (Wasm) | Mendukung aplikasi Dart berbasis web. |
