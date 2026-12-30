@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00 |
-| **title** | Dart Anonymous Function |
-| **group** | Dart |
-| **sorts** | 47 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** |  Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Dart Anonymous Function. |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Dart Anonymous Function"
+group: "Dart"
+sorts: 47
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Dart Anonymous Function."
+---
 
 ## General
  Anonymous function (fungsi anonim) itu adalah fungsi yang tidak punya nama. Bentuknya mirip fungsi biasa, tapi return type (tipe kembalian) dan namanya dihilangkan. Jadi langsung ditulis (parameter) { kode } buat dipakai langsung sebagai argumen di fungsi lain. Karena fungsi di Dart diperlakukan seperti nilai, kita bisa menyimpannya ke variabel, mengirimnya ke `forEach()`, `map()`, atau `where()`, maupun menjadikannya tipe parameter lewat `Function` atau `typedef`.
@@ -25,7 +25,7 @@
 | `typedef` | Alias tipe | Ngasih nama singkat untuk tipe fungsi | Mudahin pembacaan kode berulang |
 
 ## Example
-#### Code snippet 1
+### Code snippet 1
 ```
 void main() {
   var sapa = (String nama) {
@@ -45,7 +45,7 @@ void main() {
 }
 ```
 Di contoh 2 ini cara ringkas kalau isinya cuma satu baris rumus. Hasilnya 10 dan 24.
-### Code Snippet 3
+### Code snippet 3
 ```
 void main() {
   var warna = ['Krem', 'Biru', 'Putih'];
@@ -55,7 +55,7 @@ void main() {
 }
 ```
 Di contoh 3 ini ngelakuin aksi yang sama ke tiap isi list satu per satu. Hasilnya cetak tiap warna.
-### Code Snippet 4
+### Code snippet 4
 ```
 void main() {
   var angka = [1, 2, 3, 4, 5];
@@ -66,7 +66,7 @@ void main() {
 }
 ```
 Di contoh 4 ini where() nyaring angka genap ([2, 4]), map() ngubah tiap angka jadi kuadrat ([1, 4, 9, 16, 25]).
-### Code Snippet  5
+### Code snippet 5
 ```
 typedef Hitung = int Function(int, int);
 
@@ -91,7 +91,13 @@ Di contoh 5 ini typedef bikin nama singkat buat tipe fungsi, terus aturan hitung
 - map() dan where() bersifat males karena ngembalikan Iterable, jadi baru dievaluasi penuh kalau diiterasi atau dipanggil .toList()
 - typedef pada Dart modern fungsinya sebagai alias tipe yang dicek saat kompilasi
 
-## Compatibility
+## Spesifications
+- Bentuk block body: (parameter) { kode }.
+- Bentuk arrow: (parameter) => ekspresi.
+- Bisa disimpan ke variabel, dikirim sebagai argumen, atau dikembalikan dari fungsi.
+- Tipe fungsi bisa diberi alias pakai typedef.
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |--- |--- |--- |
 | Dart SDK (CLI/Server) | Tersedia | Mendukung penuh fungsi anonim, arrow syntax, dan typedef |
@@ -100,6 +106,4 @@ Di contoh 5 ini typedef bikin nama singkat buat tipe fungsi, terus aturan hitung
 | DartPad | Tersedia | Cocok untuk nguji potongan main() langsung di browser |
 
 ## Reference
-W3Schools. (n.d.). *Dart anonymous functions*. W3Schools Online Web Tutorials. https://www.w3schools.com/dart/dart_anonymous_functions.php
-
-
+- ref 1: W3Schools. (n.d.). *Dart anonymous functions*. W3Schools Online Web Tutorials. https://www.w3schools.com/dart/dart_anonymous_functions.php
