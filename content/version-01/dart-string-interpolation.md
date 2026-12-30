@@ -1,11 +1,15 @@
+- - -
+### date   : 2026-12-26T09:00:00+07:00
 ### tittle : Dart String Interpolation
 ### group  : Dart
 ### sorts  : 2
 ### terms  : programming
 ### owner  : Naura Poppy Kirana
 ### description : Memahami penggunaan String pada bahasa pemrograman Dart.
+- - -
 
 # Dart String Interpolation
+## General
 String interpolation merupakan cara untuk memasukkan nilai dari sebuah variabel atau hasil perhitungan langsung ke dalam sebuah teks (string).
 
 Dengan menggunakan string interpolation, kita tidak perlu menggabungkan teks dan variabel secara manual menggunakan operator +.
@@ -176,7 +180,7 @@ Pada contoh tersebut, kita membuat struk pembelian sederhana yang berisi nama ba
 Nilai total harga dihitung secara otomatis menggunakan ${harga * jumlah}.
 
 Dengan begitu, kita bisa membuat teks beberapa baris yang berisi data variabel sekaligus tanpa harus menggabungkannya satu per satu.
-### Attribute
+## Attribute
 Beberapa elemen penting yang digunakan dalam Dart String Interpolation:
 
 String Interpolation: Cara memasukkan nilai variabel atau ekspresi ke dalam string.
@@ -192,7 +196,8 @@ Concatenation (+): Operator untuk menggabungkan beberapa string.
 Raw String (r): String yang tidak memproses interpolasi dan escape character.
 
 Multi-line String: String yang terdiri dari beberapa baris dan dapat menggunakan interpolasi.
-### Contoh materi Dart String Interpolation
+
+## Example Dart String Interpolation
 ### Code Snippet 1 - Menampilkan nama mahasiswa
 dart
 
@@ -260,15 +265,35 @@ Nama: Naura
 Jumlah huruf: 5
 
 ${} digunakan untuk menjalankan method toUpperCase () dan mengambil properti length dari variabel nama.
-### Security and Privacy
+
+## Security and Privacy
 digunakan untuk menampilkan data dari variabel secara langsung ke dalam teks.
 
 Jika variabel berisi informasi pribadi atau data sensitif, pastikan informasi tersebut tidak ditampilkan kepada pihak yang tidak berwenang.
-
 Dalam aplikasi yang menampilkan input pengguna, data juga perlu diproses dan diamankan sesuai konteks penggunaannya.
-### Compatibility
-String interpolation merupakan fitur bawaan bahasa Dart sehingga dapat digunakan dalam berbagai proyek yang menggunakan Dart, termasuk pengembangan aplikasi Flutter.
-### Reference
-Dokumentasi bahasa pemrograman Dart: https://dart.dev/language/strings
 
-W3Schools. (n.d.). Dart Strings. https://www.w3schools.com/dart/dart_strings.php
+## Technical Summary
+String Interpolation merupakan fitur bawaan Dart yang digunakan untuk memasukkan nilai variabel atau hasil ekspresi ke dalam sebuah string. Fitur ini menggunakan tanda $ untuk menampilkan nilai variabel secara langsung, sedangkan ${} digunakan untuk menjalankan ekspresi, property, atau method di dalam string.
+
+String interpolation dapat digunakan dengan berbagai tipe data, seperti String, int, double, dan bool. Fitur ini juga mendukung penggunaan pada multi-line string. Dengan adanya string interpolation, penulisan teks yang berisi variabel menjadi lebih praktis dan mudah dibaca dibandingkan menggunakan concatenation dengan operator +.
+
+## Specifications
+- Bahasa Pemrograman: Dart.
+- Fitur: String Interpolation.
+- Simbol $: Digunakan untuk memasukkan nilai variabel ke dalam string.
+- Curly Braces ${}: Digunakan untuk memasukkan ekspresi, property, atau method ke dalam string.
+- Tipe Data: Dapat digunakan dengan berbagai tipe data, seperti String, int, double, dan bool.
+- Expression: Mendukung operasi atau perhitungan yang menghasilkan suatu nilai.
+- Property dan Method: Dapat digunakan untuk mengambil property atau menjalankan method dari variabel di dalam string.
+- Concatenation: Dapat menjadi alternatif penggabungan teks selain menggunakan operator +.
+- Escape Character: Menggunakan \$ untuk menampilkan simbol dolar tanpa menjalankan interpolasi.
+- Raw String: Menggunakan awalan r agar interpolasi dan escape character tidak diproses.
+- Multi-line String: Mendukung interpolasi pada string yang ditulis dalam beberapa baris.
+- Immutability: String di Dart bersifat immutable, sehingga proses interpolasi menghasilkan string baru tanpa mengubah nilai variabel aslinya.
+- 
+## Compatibility
+String interpolation merupakan fitur bawaan bahasa Dart sehingga dapat digunakan dalam berbagai proyek yang menggunakan Dart, termasuk pengembangan aplikasi Flutter.
+##  Reference
+Dart. (n.d.). Strings. Dart programming language. https://dart.dev/language/strings
+
+W3Schools. (n.d.). Dart strings. https://www.w3schools.com/dart/dart_strings.php
