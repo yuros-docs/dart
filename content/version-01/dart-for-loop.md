@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-24T09:00:00+07:00
 title: "Dart For Loop"
 group: "Dart"
 sorts: 27
-terms: "Programing"
+terms: "programing"
 owner: Mohandes Faiz Ezzati
 description: "Dokumentasi penggunaan struktur perulangan for dan for-in dalam bahasa pemrograman Dart."
 ---
@@ -20,7 +20,7 @@ Beberapa bagian dan variasi utama dalam modul Dart For Loop meliputi:<br>
 
 ## Example
 
-### code snippet 1
+###  code snipet 1
 ```dart
 void main() {
   for (var i = 0; i < 5; i++) {
@@ -29,7 +29,7 @@ void main() {
 }
 ```
 
-### code snippet 2
+###  code snipet 2
 ```dart
 void main() {
   for (int i = 0; i <= 10; i += 2) {
@@ -38,7 +38,7 @@ void main() {
 }
 ```
 
-### code snippet 3
+###  code snipet 3
 ```dart
 void main() {
   for (int i = 5; i >= 1; i--) {
@@ -47,7 +47,7 @@ void main() {
 }
 ```
 
-### code snippet 4
+###  code snipet 4
 ```dart
 void main() {
   for (int baris = 1; baris <= 3; baris++) {
@@ -60,7 +60,7 @@ void main() {
 }
 ```
 
-### code snippet 5
+###  code snipet 5
 ```dart
 void main() {
   var daftarBuku = ['Algoritma', 'Basis Data', 'Pemrograman Web'];
@@ -91,4 +91,4 @@ void main() {
 | Dart Web (`dart2js` / Wasm) | Didukung Penuh | Kompatibel penuh di seluruh browser modern melalui kompilasi web Dart. |
 
 ## Reference
-• Refsnes Data. (2026). Dart For Loop. W3Schools. w3schools.com<br>
+- Refsnes Data. (2026). Dart For Loop. W3Schools. w3schools.com
