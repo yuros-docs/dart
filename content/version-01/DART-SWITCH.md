@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27T20:00:00+07:00
 title: "DART SWITCH"
 group: "DART"
 sorts: 27
@@ -172,7 +172,14 @@ Pernyataan `switch` membandingkan satu nilai dengan beberapa `case` dan hanya me
 Tidak ada spesifikasi khusus yang di berikan oleh sumber
 
 ## Compability
-- `switch` tanpa `break` dan pola `||` di dalam `case` memerlukan Dart versi 3.0 atau lebih baru.
+
+| Fitur atau Versi | Kompatibilitas | Keterangan |
+|----|----|----|
+| `switch`, `case`, `default` | Didukung | Tersedia dalam Dart. |
+| `case` berisi tanpa `break` | Dart 3.0 ke atas | Versi bahasa sebelumnya memerlukan `break` atau pernyataan keluar lain. |
+| Pola `\|\|` pada `case` | Dart 3.0 ke atas | Menggabungkan beberapa pola dalam satu `case`. |
+| `switch` expression | Dart 3.0 ke atas | Bentuk `switch` yang menghasilkan nilai. |
+| Flutter | Didukung | Mengikuti versi bahasa Dart yang digunakan proyek. |
 
 ## Reference
 
