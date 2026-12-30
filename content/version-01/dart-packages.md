@@ -119,10 +119,8 @@ Di halaman package di pub.dev, lihat:
 - `dart pub remove`
 - `dart pub get`
 - `import 'package:...'`
+  
 ## Example
-
-Conain of example of code
-
 ###  code snipet 1: 
 
 format tanggal
