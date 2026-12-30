@@ -1,8 +1,8 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "Dart OOP"
-group: "3C"
-sorts: 1
+group: Dart
+sorts: 51
 terms: "programing"
 owner: Alifia Bunga Humaira
 description: "Konsep pemrograman berorientasi objek di Dart"
