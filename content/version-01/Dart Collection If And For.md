@@ -184,7 +184,6 @@ Collection if dan collection for merupakan fitur dalam bahasa Dart yang dapat di
   
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
 W3Schools Online Web Tutorials. (n.d.). W3Schools. Retrieved 27 December 2026, from https://www.w3schools.com/dart/dart_collection_if_for.php
 
 
