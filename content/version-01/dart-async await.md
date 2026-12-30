@@ -148,7 +148,12 @@ Future<void> main() async {
 
 ## Compability
 
-Fitur `async`/`await` sudah didukung penuh secara bawaan di semua lingkungan Dart tanpa perlu library tambahan, termasuk Dart CLI/server, Dart Web, Flutter, dan DartPad.
+| Lingkungan | Dukungan `async`/`await` | Keterangan |
+| :--- | :--- | :--- |
+| Dart CLI / Server | Didukung penuh | Bawaan, tanpa library tambahan |
+| Dart Web | Didukung penuh | Bawaan, tanpa library tambahan |
+| Flutter | Didukung penuh | Bawaan, tanpa library tambahan |
+| DartPad | Didukung penuh | Bawaan, tanpa library tambahan |
 
 ## Reference
 
