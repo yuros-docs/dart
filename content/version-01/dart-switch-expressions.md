@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 T09:00:00+07:00
+date: 2026-12-27T09:00:00+07:00
 title: "Dart Switch Expressions"
 group: "Dart"
 sorts: 67
