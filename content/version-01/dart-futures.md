@@ -36,7 +36,7 @@ Tipe future menunjukkan jenis nilai yang dihasilkan. `Future<String>` menghasilk
 
 ## Example
 
-### Contoh 1: Membuat Future
+### Code snipet 1: Membuat Future
 
 `Future.delayed()` membuat future yang selesai setelah jeda tertentu. Nilai yang dikembalikan fungsinya menjadi nilai future tersebut.
 
@@ -58,7 +58,7 @@ Instance of '_Future<String>'
 
 Kalau future langsung dicetak, yang muncul adalah tipenya, bukan nilainya. Tulisan persisnya bisa sedikit berbeda, misalnya di W3Schools tertulis `Instance of 'Future<String>'` tanpa garis bawah.
 
-### Contoh 2: Mengambil Nilai dengan then()
+### Code snipet 2: Mengambil Nilai dengan then()
 
 `then()` menjalankan fungsi ketika future selesai. Hasilnya dikirim ke fungsi itu sebagai parameter.
 
@@ -101,7 +101,7 @@ void main() {
 Total belanja: Rp45000
 ```
 
-### Contoh 3: Menangani Error dengan catchError()
+### Code snipet 3: Menangani Error dengan catchError()
 
 Kalau pekerjaan melempar exception, future selesai dengan error. `catchError()` menjalankan fungsi saat itu terjadi.
 
@@ -127,7 +127,7 @@ Terjadi masalah: Exception: Koneksi terputus
 
 Fungsi di dalam `then()` tidak dijalankan karena future tidak menghasilkan nilai. Kalau error tidak ditangani sama sekali, program berhenti dengan pesan error.
 
-### Contoh 4: Future yang Sudah Selesai
+### Code snipet 4: Future yang Sudah Selesai
 
 `Future.value()` membuat future yang nilainya sudah ada. Ini berguna saat sebuah fungsi harus mengembalikan future, padahal hasilnya sudah diketahui.
 
@@ -149,7 +149,7 @@ Nilai ujian: 95
 ```
 Walaupun nilainya sudah siap, fungsi di `then()` tetap dijalankan setelah kode biasa selesai.
 
-### Contoh 5: Menunggu Banyak Future
+### Code snipet 5: Menunggu Banyak Future
 
 `Future.wait()` menerima daftar future dan menghasilkan satu future baru. Future baru itu selesai setelah semuanya selesai. Hasilnya berupa list dengan urutan yang sama seperti daftar awal.
 
@@ -173,17 +173,7 @@ Semua file selesai diunduh
 
 `foto.jpg` selesai lebih dulu, tetapi posisinya di hasil tetap kedua sesuai urutan daftar. Kedua future berjalan bersamaan, jadi total waktunya sekitar 2 detik, bukan 3 detik.
 
-### Catatan
-
-| Kode | Fungsi |
-|------|--------|
-| `Future.delayed()` | Membuat future yang selesai setelah jeda |
-| `Future.value()` | Membuat future yang nilainya sudah ada |
-| `Future.wait()` | Menunggu beberapa future sekaligus |
-| `then()` | Mengolah nilai saat berhasil |
-| `catchError()` | Menangani error saat gagal |
-
-## Contoh: Memesan Makanan
+### Code snipet 6: Memesan Makanan
 
 ```dart
 Future<String> pesanMakanan(String menu, int detik) {
@@ -222,6 +212,42 @@ Nasi goreng siap disajikan
 - Dua baris `print` biasa muncul lebih dulu karena Dart tidak menunggu future selesai.
 - Pesanan sate muncul sebelum nasi goreng walaupun ditulis belakangan, karena jedanya 1 detik, sedangkan nasi goreng 2 detik.
 - Pesanan sate melempar exception, jadi yang berjalan adalah `catchError()`, bukan `then()`.
+
+### Catatan
+
+| Kode | Fungsi |
+|------|--------|
+| `Future.delayed()` | Membuat future yang selesai setelah jeda |
+| `Future.value()` | Membuat future yang nilainya sudah ada |
+| `Future.wait()` | Menunggu beberapa future sekaligus |
+| `then()` | Mengolah nilai saat berhasil |
+| `catchError()` | Menangani error saat gagal |
+
+## Security and Privacy
+
+Keamanan dan privasi dalam penggunaan Dart Futures:
+
+- **Penanganan Error:** Gunakan `catchError()` untuk menangani kesalahan yang terjadi selama proses asynchronous.
+- **Perlindungan Data:** Hindari menampilkan informasi pribadi atau data sensitif dalam pesan error.
+- **Keamanan Komunikasi:** Gunakan koneksi HTTPS ketika Future digunakan untuk mengambil data melalui internet.
+- **Validasi Data:** Periksa hasil yang diterima sebelum digunakan oleh program.
+
+## Technical Summary
+
+Future merupakan fitur dalam Dart yang digunakan untuk menangani proses asynchronous. Future menghasilkan nilai setelah suatu proses selesai atau error apabila proses mengalami kegagalan. Future memiliki beberapa fungsi, seperti `Future.delayed()`, `Future.value()`, `Future.wait()`, `then()`, dan `catchError()` untuk mengatur hasil serta penanganan kesalahan dalam proses asynchronous.
+
+## Spesifications
+
+- Bahasa pemrograman: Dart.
+- Library: dart:async.
+- Jenis proses: Asynchronous.
+- Tipe data: Future<T>.
+- Status: Uncompleted, Completed with a value, dan Completed with an error.
+- Pengambilan hasil: then().
+- Penanganan error: catchError().
+- Pengelolaan beberapa Future: Future.wait().
+- Pengaturan jeda waktu: Future.delayed().
+- Pembuatan Future dengan nilai: Future.value().
 
 ## Compability
 
