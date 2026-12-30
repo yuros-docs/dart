@@ -2,7 +2,7 @@
 date: 2026-12-28
 title: Dart Variable
 group: "3"
-sorts: 1
+sorts: 7
 terms: "Variable"
 owner: SITI NUR HANIFAH
 description: Dokumentasi Penggunaan Dart variable
