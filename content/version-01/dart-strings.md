@@ -1,3 +1,5 @@
+- - -
+### date  : 2026-12-26T09:00:00+07:00
 ### Title : Dart String
 ### group : Dart
 ### Sort  : 1
@@ -6,6 +8,7 @@
 ### Description : Dokumentasi mengenai tipe data String dalam Dart, termasuk penggunaan String Interpolation dan berbagai metode untuk memanipulasi teks.
 
 # Dart Strings
+## General
 String adalah tipe data yang digunakan untuk menyimpan teks, seperti nama seseorang, kalimat, alamat, atau informasi lainnya.
 
 Dalam bahasa pemrograman Dart, string ditulis menggunakan tanda petik satu (' ') atau tanda petik dua (" ").
@@ -192,7 +195,8 @@ void main() {
 Pada contoh tersebut, kita membuat string baru dengan menggabungkan huruf S dan bagian teks lama yang dimulai dari indeks 1.
 
 Dengan begitu, nilai string awal tidak diubah secara langsung.
-### Attribute
+
+## Attribute
 Beberapa properti dan karakter khusus yang digunakan dalam Dart Strings:
 
 String: Tipe data untuk menyimpan teks.
@@ -214,7 +218,8 @@ length: Properti untuk menghitung jumlah karakter.
 Index ([]): Digunakan untuk mengambil karakter berdasarkan posisi.
 
 Immutable: Sifat string yang tidak dapat diubah secara langsung.
-### Contoh Materi Dart String
+
+## Example Dart String
 ### Code Snippet 1 - Menyimpan nama Mahasiswa
 dart
 
@@ -282,14 +287,35 @@ buah [0] mengambil karakter pertama.
 buah [3] mengambil karakter pada indeks ke-3.
 
 buah[buah.length - 1] mengambil karakter terakhir.
-### Security and Privacy
-
+## Security and Privacy
 String dapat digunakan untuk menyimpan berbagai informasi, termasuk data pribadi seperti nama, alamat, dan informasi akun.
 
 Oleh karena itu, data sensitif tidak sebaiknya ditampilkan atau disimpan sembarangan. Jika string berisi informasi rahasia, pengelolaannya perlu memperhatikan keamanan dan privasi data.
-### Compatibility
+
+## Technical Summary
+String merupakan tipe data bawaan dalam bahasa pemrograman Dart yang digunakan untuk menyimpan dan mengolah teks. String dapat ditulis menggunakan tanda petik satu (' ') maupun tanda petik dua (" ").
+
+Dart menyediakan berbagai fitur untuk mengelola string, seperti escape characters, multi-line strings, raw strings, dan concatenation. Selain itu, string juga memiliki properti length untuk menghitung jumlah karakter serta indeks ([]) untuk mengambil karakter berdasarkan posisinya.
+
+String dalam Dart bersifat immutable, artinya isi string tidak dapat diubah secara langsung setelah dibuat. Jika ingin mengubah teks, kita perlu membuat nilai string baru menggunakan operasi atau metode yang tersedia.
+
+## Specifications
+- Bahasa Pemrograman: Dart.
+- Tipe Data: String, digunakan untuk menyimpan teks.
+- Single Quotes (' '): Digunakan untuk menuliskan string dengan tanda petik satu.
+- Double Quotes (" "): Digunakan untuk menuliskan string dengan tanda petik dua.
+- Escape Characters: Karakter khusus yang diawali dengan tanda garis miring terbalik (\), seperti \n, \t, \', \", \\, dan \$.
+- Multi-line String: Digunakan untuk menuliskan teks dalam beberapa baris dengan tiga tanda petik (''' atau """).
+- Raw String: Menggunakan awalan r agar escape characters dan string interpolation tidak diproses.
+- Concatenation: Menggabungkan beberapa string menggunakan operator + atau +=.
+- Property length: Digunakan untuk mengetahui jumlah karakter dalam string.
+- Index ([]): Digunakan untuk mengambil karakter berdasarkan posisi indeks yang dimulai dari angka 0.
+- Immutability: String tidak dapat diubah secara langsung setelah dibuat. Perubahan teks dilakukan dengan menghasilkan string baru.
+
+## Compatibility
 Dart Strings merupakan bagian dari fitur dasar bahasa pemrograman Dart. Penggunaannya dapat diterapkan dalam berbagai pengembangan aplikasi berbasis Dart, termasuk aplikasi Flutter.
-### Reference
+
+## Reference
 Dokumentasi bahasa pemrograman Dart: https://dart.dev/language/built-in-types#strings
 
 W3Schools. (n.d.). Dart Strings. https://www.w3schools.com/dart/dart_strings.php
