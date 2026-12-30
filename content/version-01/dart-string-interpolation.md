@@ -197,7 +197,7 @@ Raw String (r): String yang tidak memproses interpolasi dan escape character.
 
 Multi-line String: String yang terdiri dari beberapa baris dan dapat menggunakan interpolasi.
 
-## Example Dart String Interpolation
+## Example
 ### Code Snippet 1 - Menampilkan nama mahasiswa
 dart
 
@@ -291,8 +291,16 @@ String interpolation dapat digunakan dengan berbagai tipe data, seperti String, 
 - Multi-line String: Mendukung interpolasi pada string yang ditulis dalam beberapa baris.
 - Immutability: String di Dart bersifat immutable, sehingga proses interpolasi menghasilkan string baru tanpa mengubah nilai variabel aslinya.
 - 
-## Compatibility
+## ## Compatibility
+
 String interpolation merupakan fitur bawaan bahasa Dart sehingga dapat digunakan dalam berbagai proyek yang menggunakan Dart, termasuk pengembangan aplikasi Flutter.
+|---|---|---|
+| 1. | Dart SDK | String interpolation tersedia secara langsung dalam bahasa Dart tanpa memerlukan package tambahan. |
+| 2. | Flutter | Dapat digunakan untuk menggabungkan variabel atau ekspresi ke dalam teks pada aplikasi Flutter. |
+| 3. | Web | Dapat digunakan dalam aplikasi Dart yang dikompilasi untuk dijalankan pada browser. |
+| 4. | Android dan iOS | Dapat digunakan dalam aplikasi mobile berbasis Dart, termasuk aplikasi yang dikembangkan menggunakan Flutter. |
+| 5. | Desktop | Dapat digunakan dalam aplikasi desktop berbasis Dart atau Flutter pada Windows, Linux, dan macOS. |
+
 ##  Reference
 Dart. (n.d.). Strings. Dart programming language. https://dart.dev/language/strings
 
