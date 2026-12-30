@@ -179,12 +179,27 @@ Waktunya istirahat
 
 Program mencetak pesan pertama dan terakhir terlebih dahulu. Pesan pengingat muncul setelah jeda dua detik.
 
+## Security and Privacy
+
+- Penanganan Error: Pastikan kesalahan yang terjadi selama proses asynchronous ditangani dengan baik agar tidak mengganggu jalannya program.
+- Perlindungan Data: Hindari menampilkan informasi pribadi atau data sensitif melalui output program.
+- Pengelolaan Proses: Pastikan pekerjaan asynchronous dikelola dengan baik agar tidak menimbulkan proses yang tidak diperlukan.
+- Pengelolaan Waktu: Gunakan jeda waktu sesuai kebutuhan agar proses yang berjalan tidak mengganggu kinerja aplikasi.
+
 ## Technical Summary
-Contain of information about tecnical things
+Dart mendukung kode synchronous dan asynchronous. Kode synchronous dijalankan secara berurutan dari atas ke bawah, sedangkan kode asynchronous memungkinkan program menjalankan pekerjaan lain sambil menunggu proses tertentu selesai.
+
+Dart menggunakan Future.delayed() untuk menjalankan kode setelah jeda waktu tertentu dan event loop untuk mengatur pekerjaan yang menunggu. Dengan demikian, kode yang ditunda dapat dijalankan setelah kode biasa selesai.
 
 ## Spesifications
 
-Contain of information about technology spesification
+- Bahasa pemrograman: Dart.
+- Jenis pemrograman: Synchronous dan asynchronous.
+- Pengelolaan proses: Event loop.
+- Future: Menyimpan satu nilai yang akan tersedia nanti.
+- Async dan await: Digunakan untuk menulis kode yang menunggu Future dengan lebih sederhana.
+- Stream: Digunakan untuk menangani banyak nilai yang datang satu per satu.
+- Pengaturan jeda: Menggunakan Future.delayed() dan Duration.
 
 ## Compability
 
