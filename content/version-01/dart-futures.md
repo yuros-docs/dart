@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T09:40:00+07:00
-title: "Dart Futures"
+title: "dart futures"
 group: "Dart"
 sorts: 73
 terms: "programing"
-owner: "Shalwa Hilma"
-description: "Penggunaan Future dalam Dart untuk mengelola hasil pekerjaan asynchronous"
+owner: "shalwa hilma"
+description: "penggunaan Future dalam Dart untuk mengelola hasil pekerjaan asynchronous"
 ---
 
 # Dart Futures
