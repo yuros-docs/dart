@@ -10,8 +10,6 @@ description: Penjelasan mengenai penggunaan final dan const untuk membuat variab
 
 
 # General
-
-## 1. Pengertian Dart Final and Const
 Dalam Dart, `final` dan `const` merupakan kata kunci yang digunakan untuk membuat variabel yang nilainya tidak dapat diberikan nilai baru setelah ditetapkan. Keduanya memiliki fungsi yang hampir sama, tetapi terdapat perbedaan pada waktu penentuan nilainya.
 
 ## 2. Dart Final
@@ -86,7 +84,7 @@ Hasil keluaran:
 ```
 
 
-# Attribute
+## Attribute
 - final: membuat variabel yang cuma bisa ditetapkan 1 kali
 - const: membuat nilai konstan yang ditentukan saat komplikasi
 - constant: nilai yang gabisa diubah
@@ -98,9 +96,9 @@ Hasil keluaran:
 - final list: list gabisa diganti, tapi isinya masih bisa diubah
 - const list: list dan isinya gabisa diubah
 
-# Example
+## Example
 
-## Code Snippet 1 
+### Code Snipet 1 
 Menggunakan final
 
 void main() {
@@ -109,7 +107,7 @@ void main() {
   print(birthYear);
 }
 
-## Code Snippet 2 
+### Code Snipet 2 
 Final dengan tipe data
 
 void main() {
@@ -120,7 +118,7 @@ void main() {
   print(population);
 }
 
-## Code Snippet 3
+### Code Snipet 3
 Menggunakan const
 
 void main() {
@@ -131,7 +129,7 @@ void main() {
   print(daysInWeek);
 }
 
-## Code Snippet 4
+### Code Snipet 4
 Perhitungan dengan const
 
 void main() {
@@ -143,7 +141,7 @@ void main() {
   print(minutesPerDay);
 }
 
-## Code Snippet 5
+### Code Snipet 5
 Menggunakan final list
 
 void main() {
@@ -154,7 +152,7 @@ void main() {
   print(fruits);
 }
 
-# Security and Privacy
+## Security and Privacy
 
 Penggunaan final dan const dapat membantu menjaga konsistensi nilai dalam program
 
@@ -165,14 +163,14 @@ Beberapa hal yang perlu diperhatikan:
 4. jangan menganggap final dan const sebagai mekanisme perlindungan kata sandi atau data pribadi
 5. perhatikan penggunaan List karena final List masih memungkinkan perubahan pada isi datanya
 
-# Technical Summary
+## Technical Summary
 Final dan const itu kata kunci dalam Dart yang digunakan untuk membuat nilai yang tidak dapat diberikan nilai baru setelah ditetapkan
 
 Final memungkinkan nilai ditentukan pas program berjalan, kalo const mengharuskan nilai sudah diketahui ketika kompilasi
 
 Keduanya juga dapat digunakan pada List, tetapi final List masih memungkinkan perubahan isi, sedangkan const List tidak dapat dimodifikasi
 
-# Specifications
+## Specifications
 
 | Ketentuan | Final | Const |
 |---|---|---|
@@ -183,15 +181,15 @@ Keduanya juga dapat digunakan pada List, tetapi final List masih memungkinkan pe
 | Isi List dapat diubah | Ya, kalo list nya tidak konstan | Tidak |
 | Dapat dikasih nilai baru setelah deklarasi | Tidak setelah sudah ditetapkan | Tidak |
 
-# Compatibility
-Final dan const dapat digunakan bersama berbagai fitur Dart, seperti:
+## Compatibility
+| No. | Final dan const dapat digunakan bersama berbagai fitur Dart |
+|---|---|
+| 1. | Dart Variables: untuk membuat variabel yang nilainya tidak dapat diberikan nilai baru |
+| 2. | Dart Data Types: untuk menentukan tipe data nilai |
+| 3. | Dart Lists: untuk mengelola kumpulan data yang tetap atau tidak dapat diganti |
+| 4. | Dart Classes: untuk membuat properti objek yang tidak dapat diberikan nilai baru |
+| 5. | Flutter: untuk mengelola nilai tetap dan konfigurasi aplikasi |
+| 6. | Dart Functions: untuk mengelola nilai yang digunakan dalam fungsi. |
 
-- dart variables: untuk membuat variabel yang nilainya tidak dapat diberikan nilai baru
-- dart data types: untuk menentukan tipe data nilai
-- dart lists: untuk mengelola kumpulan data yang tetap atau tidak dapat diganti
-- dart lasses: untuk membuat properti objek yang tidak dapat diberikan nilai baru
-- flutter: untuk mengelola nilai tetap dan konfigurasi aplikasi
-- dart functions: untuk mengelola nilai yang digunakan dalam fungsi.
-
-# Reference
+## Reference
 W3Schools. (n.d.). *Dart Final and Const*. Retrieved December 27, 2026, from https://www.w3schools.com/dart/dart_final_const.php
