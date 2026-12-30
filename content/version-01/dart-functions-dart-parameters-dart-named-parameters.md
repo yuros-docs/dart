@@ -2,7 +2,7 @@
 date: 2026-12-27T10:00:00+07:00
 title: "Dart Functions, Dart Parameters, Dart Named Parameters"
 group: "Dart"
-sorts: 42, 43, 44
+sorts: 42
 terms: "programing"
 owner: Refa Medina
 description: "Dokumentasi 5 contoh Dart Functions, Dart Parameters, Dart Named Parameters"
