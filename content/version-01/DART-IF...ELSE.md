@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27T11:00:00+07:00
 title: "DART IF...ELSE"
 group: "DART"
 sorts: 26
@@ -247,7 +247,12 @@ Pernyataan `if`, `else if`, dan `else` digunakan untuk mengambil keputusan berda
 Tidak ada spesifikasi khusus yang di berikan oleh sumber
 
 ## Compability
-- `if`, `else if`, `else`, dan operator ternary didukung oleh Dart secara umum.
+| Fitur atau Teknologi | Kompatibilitas | Keterangan |
+|----|----|----|
+| `if`, `else if`, `else` | Didukung | Kondisi harus bernilai `bool`. |
+| Operator ternary `?:` | Didukung | Dipakai untuk memilih satu dari dua nilai. |
+| `if-case` | Dart 3.0 ke atas | Mencocokkan nilai dengan sebuah pola. |
+| Flutter | Didukung | Menggunakan bahasa Dart sehingga percabangan yang sama dapat dipakai. |
 
 ## Reference
 
