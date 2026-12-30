@@ -60,18 +60,20 @@ void main() {
 }
 ```
 ## Security and Privacy
-Contain of information about security and privacy
+Impor hanya library atau package dari sumber terpecaya karna kodenya ikut berjalan di program.
 
 ## Technical Summary
-Contain of information about tecnical things
-
+`import` ditulis sebelum kode lain
+`dart:`, file sendiri ditulis dengan nama filenya
 ## Spesifications
-Contain of information about technology spesification
+Bahasa Dart, library bawaan dari Dart SDK
 
 ## Compability
-- `dart:math` bisa digunakan di aplikasi native dan web
-- `dart:convert` bisa digunakan di aplikasi native dan web
-- `dart:io` bisa digunakan di aplikasi native, tetapi tidak bisa di web
+| Library | Native | Web |
+| --- | --- | --- |
+| `dart:math` | bisa | bisa |
+| `dart:convert` | bisa | bisa |
+| `dart:io` | bisa | tidak bisa |
 
 ## Reference
 
