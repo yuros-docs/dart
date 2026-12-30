@@ -34,7 +34,7 @@ round() / ceil() / floor() : Membulatkan angka desimal ke angka bulat terdekat (
  
 ###  code snipet 1
 Mengubah teks (String) menjadi angka bulat (int) dan desimal (double) menggunakan parse()
-
+```
 void main() {
   int age = int.parse('25');
   double price = double.parse('9.99');
@@ -42,20 +42,20 @@ void main() {
   print(age + 1);     // Hasil: 26
   print(price * 2);   // Hasil: 19.98
 }
-
+```
 ###  code snipet 2
 Mengubah teks menjadi angka secara aman menggunakan tryParse(). Jika teks tidak valid, program tetap jalan dan memberikan hasil null
-
+```
 void main() {
   print(int.tryParse('42'));       // Hasil: 42
   print(int.tryParse('abc'));      // Hasil: null
   print(double.tryParse('2.5'));   // Hasil: 2.5
   print(double.tryParse('hello')); // Hasil: null
 }
-
+```
 ###  code snipet 3
 Mengubah teks menjadi boolean (true atau false)
-
+```
 void main() {
   bool isMember = bool.parse('true');
   bool isAdmin = bool.parse('false');
@@ -64,10 +64,10 @@ void main() {
   print(isAdmin);                // Hasil: false
   print(bool.tryParse('yes'));   // Hasil: null
 }
-
+```
 ###  code snipet 4
 Mengubah angka menjadi teks (String) dengan toString(), atau membatasi angka di belakang koma dengan toStringAsFixed()
-
+```
 void main() {
   int score = 95;
   String text = 'Score: ' + score.toString();
@@ -77,10 +77,10 @@ void main() {
   print(price.toStringAsFixed(2)); // Hasil: 4.57
   print(price.toStringAsFixed(0)); // Hasil: 5
 }
-
+```
 ###  code snipet 5
 Mengubah antara int dan double, serta membulatkan angka desimal
-
+```
 void main() {
   int apples = 5;
   double weight = 7.9;
@@ -92,7 +92,7 @@ void main() {
   print(x.ceil());  // Hasil: 8 (bulat ke atas)
   print(x.floor()); // Hasil: 7 (bulat ke bawah)
 }
-
+```
 ## Security and Privacy
 Saat mengubah tipe data dalam aplikasi, ada beberapa hal penting terkait keamanan (security) yang perlu diperhatikan:
 
@@ -113,7 +113,12 @@ Library: Bagian dari core library
 Penanganan Error: Metode parse() melempar pengecualian (exception) FormatException jika format teks tidak valid, sedangkan tryParse() mengembalikan null.
 
 ## Compability
-Pernyataan ini memiliki kompabilitas dengan Flutter, Dart Web, Dart Server/CLI dan Flutter Desktop
+| Teknologi | Status Kompabilitas | Keterangan |
+| --- | --- | --- |
+| Flutter (Android & iOS) | didukung penuh| Dapat langsung digunakan untuk mengolah input teks dari pengguna di aplikasi mobile |
+| Dart Web (JavaScript) | didukung penuh | Berjalan normal saat dikompilasi ke JavaScript untuk aplikasi web |
+| Dart Server / CLI | didukung penuh | Berjalan di Dart VM untuk aplikasi backend maupun command line |
+| Flutter Desktop |didukung penuh| Kompatibel penuh untuk aplikasi Windows, macOS, dan Linuxy |
 
 ## Reference
-https://www.w3schools.com/dart/dart_type_conversion.php
+W3Schools. (n.d.). Dart type conversion. Diakses pada 27 Desember 2026, dari https://www.w3schools.com/dart/dart_type_conversion.php
