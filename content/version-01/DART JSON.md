@@ -147,9 +147,20 @@ void main() {
 3. Panggilan Otomatis `toJson()`: Jika sebuah objek memiliki metode `toJson()`, `jsonEncode(newBook)` akan memanggilnya secara otomatis dan memberi hasil yang sama dengan `jsonEncode(newBook.toJson())`.
 
 ## Spesifications
+- Pustaka: `dart:convert` (pustaka inti bawaan Dart SDK)
+- Standar Format: JSON (RFC 8259 / ECMA-404)
+- Tipe Data yang Didukung `jsonEncode()`: `String`, `num` (`int`/`double`), `bool`, `null`, `List`, `Map` dengan *key* bertipe `String`, serta objek *class* dengan metode `toJson()`.
 
 ## Compability
+Tabel perbandingan padanan fungsi encode dan decode JSON pada berbagai bahasa pemrograman:
 
+| Bahasa / Platform | Pustaka / Modul | Encode (Objek ke JSON) | Decode (JSON ke Objek) | Pretty Print | 
+| ----- | ----- | ----- | ----- | ----- | 
+| **Dart** | `dart:convert` | `jsonEncode()` | `jsonDecode()` | `JsonEncoder.withIndent('  ')` | 
+| **JavaScript / Node.js** | Bawaan (`JSON`) | `JSON.stringify()` | `JSON.parse()` | `JSON.stringify(obj, null, 2)` | 
+| **Python** | `json` | `json.dumps()` | `json.loads()` | `json.dumps(obj, indent=2)` | 
+| **PHP** | Bawaan (ekstensi JSON) | `json_encode()` | `json_decode()` | `json_encode($obj, JSON_PRETTY_PRINT)` | 
+| **Go** | `encoding/json` | `json.Marshal()` | `json.Unmarshal()` | `json.MarshalIndent()` | 
 
 ## Reference
 - Dart. (n.d.). dart:convert library. Dart API documentation. https://api.dart.dev/dart-convert/dart-convert-library.html
