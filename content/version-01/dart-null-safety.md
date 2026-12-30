@@ -28,7 +28,7 @@ late : Menandakan variabel non-nullable akan diisi nilainya nanti sebelum pertam
  
 ###  code snipet 1
 Membuat variabel yang boleh bernilai null (nullable) dengan menambahkan tanda tanya (?)
-
+```
 void main() {
   String name = 'Budi';     // Tidak boleh null
   String? nickname = null;  // Boleh null karena ada tanda ?
@@ -36,20 +36,20 @@ void main() {
   print(name);     // Hasil: Budi
   print(nickname); // Hasil: null
 }
-
+```
 ###  code snipet 2
 Menggunakan operator ?? untuk memberikan nilai cadangan jika data kosong (null)
-
+```
 void main() {
   String? username;
   String displayName = username ?? 'Tamu';
 
   print(displayName); // Hasil: Tamu (karena username masih null)
 }
-
+```
 ###  code snipet 3
 Menggunakan operator ??= untuk mengisi nilai hanya saat variabel masih bernilai null
-
+```
 void main() {
   String? city;
   city ??= 'Jakarta';  // Diisi karena city masih null
@@ -57,10 +57,10 @@ void main() {
 
   print(city); // Hasil: Jakarta
 }
-
+```
 ###  code snipet 4
 Menggunakan operator ?. untuk mengakses properti (seperti .length) dengan aman tanpa menyebabkan error
-
+```
 void main() {
   String? message;
   print(message?.length); // Hasil: null (tidak crash)
@@ -68,10 +68,10 @@ void main() {
   message = 'Halo';
   print(message?.length); // Hasil: 4
 }
-
+```
 ###  code snipet 5
 Menggunakan kata kunci late untuk menunda pengisian nilai variabel, dan operator ! saat yakin nilainya tidak kosong
-
+```
 void main() {
   late String greeting;
   greeting = 'Selamat pagi!';
@@ -80,7 +80,7 @@ void main() {
   String? text = 'Dart';
   print(text!.toUpperCase()); // Hasil: DART
 }
-
+```
 ## Security and Privacy
 Penerapan null memberikan dampak positif bagi keamanan, diantaranya adalah:
 1. Mencegah Aplikasi Berhenti Mendadak (Crash / DoS): Banyak aplikasi mengalami crash di perangkat pengguna karena mencoba membaca data yang ternyata kosong (NullPointerException). Null Safety menangkap masalah ini sejak tahap penulisan kode
@@ -104,7 +104,12 @@ Tipe Sistem: Sound Null Safet
 Penanganan Error: Memunculkan kesalahan kompilasi jika variabel non-nullable diberi nilai null, atau runtime error jika operator ! digunakan pada nilai null
 
 ## Compability
-Pernyataan ini memiliki kompabilitas dengan Flutter, Dart Web, Dart Server/CLI dan Flutter Desktop
+| Teknologi | Status Kompabilitas | Keterangan |
+| --- | --- | --- |
+| Flutter (Android & iOS) | didukung penuh| Wajib aktif pada versi Flutter modern dan Dart 3 |
+| Dart Web (JavaScript) | didukung penuh | Membantu menghasilkan kode JavaScript yang lebih aman dan minim error |
+| Dart Server / CLI | didukung penuh | Berjalan optimal di Dart VM untuk aplikasi backend maupun command linee |
+| Flutter Desktop |didukung penuh| Kompatibel penuh untuk aplikasi Windows, macOS, dan Linuxy |
 
 ## Reference
-https://www.w3schools.com/dart/dart_null_safety.php
+W3Schools. (n.d.). Dart null safety. Diakses pada 28 Desember 2026, dari https://www.w3schools.com/dart/dart_null_safety.php
