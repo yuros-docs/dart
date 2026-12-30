@@ -174,11 +174,21 @@ Spread operator hanya memasukkan isi koleksi ke koleksi lain. Operator ini tidak
 
 ## Spesifications
 
-None
+| Spesifikasi | Keterangan |
+| --- | --- |
+| Bahasa | Dart |
+| Fitur | Spread dan null-aware spread |
+| Sintaks | `...koleksi` dan `...?koleksi` |
+| Versi minimum | Dart 2.3 (`?` pada tipe: Dart 2.12) |
 
 ## Compability
 
-Spread operator merupakan bagian dari bahasa Dart dan dapat digunakan pada List, Set, dan Map. Null-aware spread (`...?`) digunakan ketika koleksi yang disebarkan mungkin bernilai null.
+| Teknologi | Dukungan | Keterangan |
+| --- | --- | --- |
+| List | Didukung | Menggabungkan dan menyalin |
+| Set | Didukung | Duplikat hanya disimpan sekali |
+| Map | Didukung | Key terakhir yang dipakai |
+| Flutter | Didukung | Lazim pada daftar widget 
 
 ## Reference
 
