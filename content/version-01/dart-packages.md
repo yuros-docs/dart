@@ -2,7 +2,7 @@
 date: 2026-12-27T09:00:00+07:00
 title: "dart packages"
 group: "dart libraries"
-sorts: 2
+sorts: 78
 terms: "programming"
 owner: laras Kinanthi Annanto
 description: "cara memakai package di Dart"
@@ -177,10 +177,10 @@ void main() {
 Periksa package di pub.dev sebelum pakai, terutama pada publisher dan tanggal pembaruannya.
 
 ## Technical Summary
-Contain of information about tecnical things
+Package didaftarkan di `pubspec.yaml`, diunduh dengan `dart pub`, lalu diimpor pembaruannya.
 
 ## Spesifications
-Contain of information about technology spesification
+Bahasa Dart, package manager `pub`, dan file konfigurasi `pubspec.yaml.`
 
 ## Compability
 package digunakan proyek dart dan flutter dengan menambahkannya lewat `pubspec.yaml`. Dukungan platform tiap package berbeda, jadi perlu di periksa di pub.dev.
