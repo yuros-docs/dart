@@ -96,7 +96,7 @@ tidak ada spesifikasi khusus
 
 ## Compability
 
-variavle dart memiliki fungsi yaitu agar dapat mengunakan fitur inti bahasa di device berbeda
+variable dart memiliki fungsi yaitu agar dapat mengunakan fitur inti bahasa di device berbeda
 
 ## Reference
 
