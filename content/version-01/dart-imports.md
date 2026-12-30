@@ -76,7 +76,5 @@ Bahasa Dart, library bawaan dari Dart SDK
 | `dart:io` | bisa | tidak bisa |
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1 : W3Schools. (n.d.). *Dart imports*. https://www.w3schools.com/dart/dart_libraries.php
 - ref 2 : Dart. (n.d.). *Dart's core libraries*. https://dart.dev/libraries
