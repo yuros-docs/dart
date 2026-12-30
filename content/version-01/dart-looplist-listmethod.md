@@ -2,7 +2,7 @@
 date: 2026-12-25T19:00:00+07:00
 title: "Dart Loop Lists dan Dart List Methods"
 group: "Dart"
-sorts: 34, 35
+sorts: 34
 terms: "programing"
 owner: puja rahma andini
 description: "Dokumentasi gabungan perulangan List (for-in, for berindeks, forEach, asMap) serta metode dan
@@ -28,40 +28,40 @@ Dokumentasi ini berada pada tingkat dasar hingga menengah dengan fokus pada peng
 
 ## Example
 ### contoh 1 perulangan for-in
-void main() {
+```void main() {
   final fruits = ['apple', 'banana', 'cherry'];
   for (final fruit in fruits) {
     print(fruit);
   }
 }
-
+```
 ###  contoh 2 perulangan forEach().
-void main() {
+```void main() {
   final cars = ['Volvo', 'BMW', 'Ford'];
   cars.forEach((car) => print('I drive a $car'));
 }
-
+```
 ###  Contoh 3: mengurutkan angka dari rendah ke tinggi dengan metode Sort()
-void main() {
+```void main() {
   final numbers = [42, 7, 19, 3];
   numbers.sort();
   print(numbers);
 }
-
+```
 ###  Contoh 4: menggabungkan semua item menjadi satu nilai dengan metode rereduce() dan fold()
-void main() {
+```void main() {
   final numbers = [3, 8, 2, 5];
   final sum = numbers.reduce((a, b) => a + b);
   print(sum);
 }
-
+```
 ###  Contoh 5: mengembalikan nilai true dengan metode any() dan every()
-void main() {
+```void main() {
   final ages = [17, 22, 35, 41];
   print(ages.any((age) => age < 18));
   print(ages.every((age) => age >= 18));
 }
-
+```
 ## Security and Privacy
 tidak ada dampak keamanan dan privasi karena pada contoh ini seluruh elemen berupa nilai statis di memoir lokal. di aplikasi nyata, mutase list saat iterasi dapat memicu gangguan stabilitas state, sementara pemanggilan reduce() pada koleksi kosong atau pencetakan hasil join() atas data sensitif ke log berpotensi memicu crash maupun kebocoran informasi.
 
@@ -80,6 +80,5 @@ mengacu pada Pustaka inti dart:core (List, Iterable, Comparable.compareTo) untuk
 | Dart CLI / Server | Didukung penuh | Dapat dijalankan langsung lewat `dart run` |
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
 - W3Schools. (n.d.). SQL Dart List Looping. W3Schools.
 - W3Schools. (n.d.). SQL Dart List Methods. W3Schools.
