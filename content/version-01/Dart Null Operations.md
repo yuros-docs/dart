@@ -114,32 +114,6 @@ Hasil: Rabbit dan null
 
 Pada kode tersebut, `List<String>? animals` digunakan untuk membuat variabel animals yang bertipe List dan berisi kumpulan data berupa teks. Data `['Cat', 'Rabbit', 'Bird']` merupakan kumpulan nilai yang dimasukkan ke dalam List animals. Selanjutnya, `List<String>? vehicles` digunakan untuk membuat variabel vehicles yang dapat menyimpan List berisi teks atau bernilai `null`. Perintah `print(animals?[1])` digunakan untuk menampilkan elemen pada indeks ke-1 dari List animals. Hasilnya adalah Rabbit karena indeks pada List dimulai dari angka 0. Sementara itu, `print(vehicles?[1])` digunakan untuk mencoba mengakses elemen pada indeks ke-1 dari vehicles, tetapi karena variabel vehicles bernilai `null`, hasil yang ditampilkan juga `null`.
 
-## code snipet 6
-Operator ?..
-```dart
-StringBuffer? message = StringBuffer();
-StringBuffer? note;
-
-void main() {
-  message
-    ?..write('Good')
-    ..write(' Morning');
-
-  print(message);
-
-  note
-    ?..write('Good')
-    ..write(' Morning');
-
-  print(note);
-}
-```
-Hasil: Good Morning dan null
-
-### **Penjelasan**
-
-Pada kode tersebut, `StringBuffer? message = StringBuffer()` digunakan untuk membuat variabel message yang menggunakan objek StringBuffer untuk menyusun teks secara bertahap. Selanjutnya, `StringBuffer? note` digunakan untuk membuat variabel note yang dapat menyimpan objek StringBuffer atau bernilai `null`. Karena belum diberikan objek, variabel note secara otomatis bernilai `null`. Kemudian, `void main()` merupakan fungsi utama yang menjalankan seluruh perintah program. Perintah `message?..write('Good')` digunakan untuk menambahkan teks Good ke dalam objek message melalui metode `write()`, selama objek tersebut tidak bernilai `null`. Selanjutnya, `..write(' Morning')` merupakan operator Cascade yang digunakan untuk menambahkan teks Morning ke objek yang sama setelah perintah sebelumnya dijalankan. Perintah `print(message)` digunakan untuk menampilkan isi objek message, yaitu Good Morning. Sementara itu, `note?..write('Good')` mencoba menambahkan teks Good ke dalam objek note, tetapi karena note bernilai `null`, perintah tersebut tidak dijalankan. Begitu pula dengan `..write(' Morning')` yang tidak dijalankan karena objek note tidak tersedia. Terakhir, `print(note)` digunakan untuk menampilkan nilai variabel note, yaitu `null`.
-
 ## Security and Privacy
 Null-aware Operators tidak memiliki dampak langsung terhadap keamanan dan privasi. Operator ini berfungsi untuk menangani nilai null dalam program Dart, bukan untuk melindungi data atau mengatur keamanan informasi.
 
