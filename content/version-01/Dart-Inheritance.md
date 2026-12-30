@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26
+date: 2026-12-24T09:00:00+07:00
 title: "Dart Inheritance"
 group: "Dart"
 sorts: 2
@@ -89,4 +89,4 @@ Mendukung single inheritance dan multilevel inheritance melalui rantai `extends`
 | `super` constructor & method | Didukung | Didukung | Wajib jika induk punya ctor berparameter |
 
 ## Reference
-Dart Inheritance. W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/dart/dart_inheritance.php
+Dart Inheritance. (t.t.). W3Schools. Diambil 26 Desember 2026, dari https://www.w3schools.com/dart/dart_inheritance.php
