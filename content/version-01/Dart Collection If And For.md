@@ -161,11 +161,15 @@ Collection if dan collection for dapat digunakan untuk memasukkan data ke dalam 
 - `if` dapat digabungkan dengan `for` untuk menyaring data.
 - Fitur ini dapat digunakan pada List, Set, dan Map.
 
-## Specification
+## Spesifications
 
-None
+| Spesifikasi | Keterangan |
+| --- | --- |
+| Bahasa | Dart |
+| Fitur | Collection if dan collection for |
+| Sintaks | `if (kondisi) ite
 
-## Compatibility
+## Compability
 
 Collection if dan collection for merupakan fitur dalam bahasa Dart yang dapat digunakan bersama berbagai jenis collection, seperti List, Set, dan Map. Fitur ini juga dapat diterapkan dalam pengembangan aplikasi menggunakan Flutter, terutama ketika ingin menampilkan atau menyusun beberapa widget berdasarkan kondisi dan perulangan.
 
