@@ -1,8 +1,8 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09.00+07.00
 title: Dart Final and Const
 group: Dart
-sorts: 33
+sorts: 7
 terms: final, const, constant, compile-time constant, runtime, immutable
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai penggunaan final dan const untuk membuat variabel yang nilainya tidak dapat diganti dalam bahasa pemrograman Dart
