@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Dart Break/Continue"
-Group: "Dart"
-Sorts: 28
-Terms: "Programing"
-Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan pernyataan kontrol alur break dan continue untuk mengatur eksekusi perulangan di Dart."
+date: 2026-12-28
+title: "Dart Break/Continue"
+group: "Dart"
+sorts: 28
+terms: "Programing"
+owner: Mohandes Faiz Ezzati
+description: "Dokumentasi penggunaan pernyataan kontrol alur break dan continue untuk mengatur eksekusi perulangan di Dart."
 ---
 
 ## General
@@ -19,22 +19,78 @@ Beberapa pernyataan dan mekanisme kontrol dalam modul Dart Break/Continue melipu
 
 ## Example
 
-Conain of example of code
+### code snippet 1
+```dart
+void main() {
+  for (var i = 0; i < 10; i++) {
+    if (i == 4) {
+      break;
+    }
+    print('Break for: $i');
+  }
+}
+```
 
-###  Contoh 1
-![Dart-Break-Continue 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue1.png)
+### code snippet 2
+```dart
+void main() {
+  final buah = ['apel', 'pisang', 'ceri', 'mangga'];
+  for (final item in buah) {
+    if (item == 'ceri') {
+      print('Ditemukan: $item');
+      break;
+    }
+  }
+}
+```
 
-###  Contoh 2
-![Dart-Break-Continue 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue2.png)
+### code snippet 3
+```dart
+void main() {
+  int counter = 1;
+  while (counter <= 10) {
+    if (counter == 3) {
+      break;
+    }
+    print('Break while: $counter');
+    counter++;
+  }
+}
+```
 
-###  Contoh 3
-![Dart-Break-Continue 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue3.png)
+### code snippet 4
+```dart
+void main() {
+  for (var i = 1; i <= 5; i++) {
+    if (i == 3) {
+      continue;
+    }
+    print('Continue for: $i');
+  }
+}
+```
 
-###  Contoh 4
-![Dart-Break-Continue 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue4.png)
+### code snippet 5
+```dart
+void main() {
+  int n = 0;
+  while (n < 6) {
+    n++;
+    if (n % 2 == 0) {
+      continue;
+    }
+    print('Ganjil (continue while): $n');
+  }
+}
+```
 
-###  Contoh 5
-![Dart-Break-Continue 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-break-continue5.png)
+## Security and Privacy
+• Menghindari Infinite Loop pada `while`: Saat menggunakan `continue` di dalam `while` atau `do-while`, pembaruan variabel penghitung (`i++`) harus ditempatkan sebelum pernyataan `continue` agar kondisi tidak terjebak pada nilai yang sama selamanya.<br>
+• Kejelasan Alur Kontrol: Penggunaan `break` dan `continue` yang terlalu bertingkat tanpa kondisi jelas dapat menyulitkan proses audit logika program.
+
+## Technical Summary
+• Optimasi Pencarian Data: Pernyataan `break` meningkatkan efisiensi eksekusi ketika mencari data dalam daftar besar karena iterasi langsung dihentikan segera setelah elemen yang dicari ditemukan.<br>
+• Perilaku Lompatan Iterasi: Pada `for` loop, `continue` langsung menjalankan ekspresi pembaruan (*Statement 3*), sedangkan pada `while` loop, `continue` langsung kembali memeriksa ekspresi kondisi.
 
 ## Spesifications
 • Dart Language Specification (ECMA-408) — Mendefinisikan aturan *jump statements* (`break` dan `continue`) serta cakupan target perulangan atau `switch` yang valid.<br>
