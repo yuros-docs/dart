@@ -154,6 +154,7 @@ berikut contoh-contohnya
 - Hindari menyimpan informasi rahasia seperti kata sandi atau token akses dalam record tanpa mekanisme perlindungan yang sesuai.
 
 - Batasi penggunaan dan penampilan data sesuai kebutuhan program.
+
 ## Technical Summary
 Dart Records dan Patterns merupakan bagian dari fitur bahasa Dart yang membantu proses pengelompokan dan pengambilan data.
 
