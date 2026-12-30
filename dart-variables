@@ -1,8 +1,8 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09.00+07.00
 title: Dart Variables
 group: Dart
-sorts: 31
+sorts: 6
 terms: variables, var, string, int, double, bool, type inference, identifer
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai variabel dalam bahasa pemrograman Dart, termasuk deklarasi, tipe data, perubahan nilai, dan aturan penamaan variabel
