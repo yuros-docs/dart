@@ -183,7 +183,11 @@ Package didaftarkan di `pubspec.yaml`, diunduh dengan `dart pub`, lalu diimpor p
 Bahasa Dart, package manager `pub`, dan file konfigurasi `pubspec.yaml.`
 
 ## Compability
-package digunakan proyek dart dan flutter dengan menambahkannya lewat `pubspec.yaml`. Dukungan platform tiap package berbeda, jadi perlu di periksa di pub.dev.
+| Teknologi | Keterangan |
+| --- | --- |
+| Proyek Dart | bisa, ditambahkan lewat `pubspec.yaml` |
+| Proyek Flutter | Bisa, ditambahkan lewat `pubspec.yaml` |
+| Platform (web, mobile, dekstop) | tergantung package |
 
 ## Reference
 - ref 1 : W3Schools. (n.d.). *Dart packages*. https://www.w3schools.com/dart/dart_packages.php
