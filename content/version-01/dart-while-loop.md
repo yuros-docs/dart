@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28
+date: 2026-12-24T09:00:00+07:00
 title: "Dart While Loop"
 group: "Dart"
 sorts: 26
-terms: "Programing"
+terms: "programing"
 owner: Mohandes Faiz Ezzati
 description: "Dokumentasi penggunaan struktur perulangan while dan do-while dalam bahasa pemrograman Dart."
 ---
@@ -19,7 +19,7 @@ Beberapa komponen dan jenis perulangan utama dalam modul Dart While Loop meliput
 
 ## Example
 
-### code snippet 1
+###  code snipet 1
 ```dart
 void main() {
   var i = 0;
@@ -30,7 +30,7 @@ void main() {
 }
 ```
 
-### code snippet 2
+###  code snipet 2
 ```dart
 void main() {
   int hitungMundur = 3;
@@ -41,7 +41,7 @@ void main() {
 }
 ```
 
-### code snippet 3
+###  code snipet 3
 ```dart
 void main() {
   int angka = 1;
@@ -54,7 +54,7 @@ void main() {
 }
 ```
 
-### code snippet 4
+###  code snipet 4
 ```dart
 void main() {
   int x = 0;
@@ -65,7 +65,7 @@ void main() {
 }
 ```
 
-### code snippet 5
+###  code snipet 5
 ```dart
 void main() {
   int nilai = 10;
@@ -97,4 +97,4 @@ void main() {
 | Dart Web (`dart2js` / Wasm) | Didukung Penuh | Ditranspilasi langsung menjadi konstruksi `while` standar JavaScript/Wasm. |
 
 ## Reference
-• Refsnes Data. (2026). Dart While Loop. W3Schools. w3schools.com<br>
+- Refsnes Data. (2026). Dart While Loop. W3Schools. w3schools.com
