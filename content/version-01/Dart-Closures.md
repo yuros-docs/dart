@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| **date** | 2026-12-29 T09:00:00+07:00 |
-| **title** | Dart Closures |
-| **group** | Dart |
-| **sorts** | 48 |
-| **terms** | programing |
-| **owner** | Muhamad Zulfi Alfa Rhizzi |
-| **description** |  Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Dart Closures |
+---
+date: 2026-12-24T09:00:00+07:00
+title: "Dart Closures"
+group: "Dart"
+sorts: 48
+terms: "programing"
+owner: Muhamad Zulfi Alfa Rhizzi
+description: "Penjelasan umum, contoh penerapan, keamanan, dan kompatibilitas Dart Closures"
+---
 
 ## General
 Dengan closure, sebuah fungsi tetap bisa pakai atau ngubah variabel yang ada di sekitarnya. Karena itu, kita juga bisa bikin fungsi pembuat misalnya buat penghitung atau pengali yang ngehasilin fungsi baru lengkap dengan nilainya itu sendiri. Setiap kali fungsi pembuat itu dipanggil, fungsi itu bakal nyiapin tempat variabel yang terpisah biar hitungannya tidak saling nyampur. closure jg langsung ngeliat ke variabel aslinya, jadi kalau isi variabel itu berubah, closure otomatis ikut pakai nilai yang paling baru, bukan nilai lama pas pertama kali dibuat.
@@ -106,7 +106,12 @@ Di contoh 5 ini Closure tidak menyimpan salinan isi status saat pertama kali dib
 - Tiap kali buatPenghitung() atau buatPengali() dipanggil, Dart bikin kotak variabel baru yang beda-beda
 - Kalau isi variabel luar diubah, closure langsung pakai nilai yang baru pas dijalanin
 
-## Compatibility
+## Spesifications
+- Closure adalah fungsi yang mengakses variabel dari lingkup leksikal di sekitarnya.
+- Variabel yang ditangkap berupa referensi, bukan salinan nilai.
+- Tipe fungsi balikan bisa ditulis, contohnya int Function().
+
+## Compability
 | Sistem/Database | Status | Catatan singkat |
 |---|---|---|
 | Dart SDK (CLI/Server) | Tersedia | Closure dan fungsi pembuat jalan penuh |
@@ -115,4 +120,4 @@ Di contoh 5 ini Closure tidak menyimpan salinan isi status saat pertama kali dib
 | DartPad | Tersedia | Enak buat coba potongan main() langsung dibrowser |
 
 ## Reference
-W3Schools. (n.d.). Dart closures. W3Schools Online Web Tutorials. https://www.w3schools.com/dart/dart_closures.php
+- ref 1: W3Schools. (n.d.). Dart closures. W3Schools Online Web Tutorials. https://www.w3schools.com/dart/dart_closures.php
