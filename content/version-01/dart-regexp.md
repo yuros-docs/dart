@@ -5,7 +5,7 @@ group: "dart"
 sorts: 37
 terms: "programing"
 owner: Aston Kelana Untara
-description: "content description"
+description: "dokumentasi dart RegExp"
 ---
 
 ## General
@@ -66,13 +66,15 @@ Pola Dasar (Common Patterns):
 ## Example
 
 [Snippet 1: Membuat RegExp dan hasMatch()]
+```
 void main() {
   RegExp digits = RegExp(r'\d');
   print(digits.hasMatch('Room 12'));   // Output: true
   print(digits.hasMatch('Kitchen'));   // Output: false
 }
-
+```
 [Snippet 2: Pola Validasi PIN & Opsi caseSensitive]
+```
 void main() {
   RegExp pin = RegExp(r'^\d{4}$');
   print(pin.hasMatch('1234'));         // Output: true
@@ -82,8 +84,9 @@ void main() {
   RegExp cat = RegExp(r'cat', caseSensitive: false);
   print(cat.hasMatch('My CAT is black')); // Output: true
 }
-
+```
 [Snippet 3: Mencari Kecocokan dengan firstMatch() dan allMatches()]
+```
 void main() {
   RegExp number = RegExp(r'\d+');
   RegExpMatch? match = number.firstMatch('Order 45 has 3 items');
@@ -97,8 +100,9 @@ void main() {
   List colors = word.allMatches(text).map((m) => m.group(0)!).toList();
   print(colors);                       // Output: [red, green, blue]
 }
-
+```
 [Snippet 4: Mengambil Bagian Teks dengan Groups & Named Groups]
+```
 void main() {
   RegExp datePattern = RegExp(r'(\d{4})-(\d{2})-(\d{2})');
   RegExpMatch? dateMatch = datePattern.firstMatch('The party is on 2026-12-24.');
@@ -115,8 +119,9 @@ void main() {
     print(emailMatch.namedGroup('domain')); // Output: example.com
   }
 }
-
+```
 [Snippet 5: Mengganti dan Memecah Teks (replaceAll, split, contains)]
+```
 void main() {
   String phone = 'Call 555-123-4567 now';
   String hidden = phone.replaceAll(RegExp(r'\d'), '*');
@@ -126,7 +131,7 @@ void main() {
   print(fruits.split(RegExp(r'[,;\s]+'))); // Output: [apple, banana, cherry, kiwi]
   print(fruits.contains(RegExp(r'\d')));   // Output: false
 }
-
+```
 ## Security and Privacy
 
 Dalam konteks materi teknis Dart RegExp di W3Schools:
@@ -159,18 +164,23 @@ Dalam konteks materi teknis Dart RegExp di W3Schools:
                   disederhanakan untuk kemudahan belajar dan latihan.
 
 ## Spesifications
-
-Contain of information about technology spesification
-
+```
+• Mendukung multi-paradigma, utamanya berorientasi objek (Object-Oriented Programming / OOP) berbasis kelas di mana semua hal (termasuk angka dan fungsi) adalah objek, serta mendukung gaya pemrograman fungsional dan imperatif.
+• Bersifat statically typed (pengecekan tipe saat kompilasi) namun dilengkapi type inference (penentuan tipe otomatis seperti kata kunci var).
+• Mencegah error akibat nilai null secara default sejak waktu kompilasi, kecuali variabel secara eksplisit ditandai dapat bernilai null (misalnya String? atau int?).
+• Menggunakan Automatic Garbage Collection (pengumpul sampah otomatis) berkecepatan tinggi yang dioptimalkan untuk alokasi objek antarmuka pengguna (UI) yang cepat.
+• Menggunakan sintaksis bergaya C (C-style syntax) yang mirip dengan Java, C++, dan JavaScript, serta distandarisasi di bawah spesifikasi ECMA-408.
+• Eksekusi kode Dart berjalan di atas event loop yang mendukung pemrograman asinkron secara bawaan menggunakan Future, async/await, dan Stream.
+• Pemrosesan paralel di Dart menggunakan Isolates—unit pekerja independen yang masing-masing memiliki memori dan event loop sendiri, serta berkomunikasi melalui pengiriman pesan (message passing).
+```
 ## Compability
 
-- Seluruh fungsi `RegExp`, `RegExpMatch`, dan method `String` terkait
-  merupakan bagian dari `dart:core`.
-- Kompatibel di semua platform yang didukung Dart SDK (VM, Web/JS, AOT,
-  Flutter untuk Android, iOS, Web, dan Desktop) tanpa dependensi eksternal.
-- Penggunaan `RegExpMatch?` (nullable) dan operator null-assertion (`!`)
-  sesuai dengan Dart Null Safety (Dart 2.12 ke atas hingga Dart 3).
+| Aspek | Detail | Catatan Kompatibilitas |
+| --- | --- | --- |
+| Cakupan API | `RegExp`, `RegExpMatch`, dan method `String` terkait | Bagian bawaan dari `dart:core` |
+| Platform & Dependensi | VM, Web/JS, AOT, serta Flutter (Android, iOS, Web, Desktop) | Kompatibel di semua platform Dart SDK tanpa dependensi eksternal |
+| Null Safety | `RegExpMatch?` (nullable) dan operator null-assertion (`!`) | Sesuai dengan Dart Null Safety (Dart 2.12+ hingga Dart 3) |
 
 ## Reference
 
-w3schools.com
+W3Schools. (n.d.). *Dart RegExp*. https://www.w3schools.com/dart/dart_regex.php
