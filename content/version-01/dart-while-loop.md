@@ -1,42 +1,84 @@
 ---
-Date: 2026-12-27
-Title: "Dart While Loop"
-Group: "Dart"
-Sorts: 26
-Terms: "Programing"
-Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan struktur perulangan while dan do-while dalam bahasa pemrograman Dart."
+date: 2026-12-28
+title: "Dart While Loop"
+group: "Dart"
+sorts: 26
+terms: "Programing"
+owner: Mohandes Faiz Ezzati
+description: "Dokumentasi penggunaan struktur perulangan while dan do-while dalam bahasa pemrograman Dart."
 ---
 
 ## General
-Perulangan `for` dalam bahasa pemrograman Dart digunakan ketika jumlah iterasi atau perulangan sudah diketahui secara pasti. Dart juga mendukung perulangan bersarang (*nested loop*) serta perulangan `for-in` untuk menelusuri setiap elemen di dalam koleksi data seperti `List` atau `Set`.
+Perulangan `while` dalam bahasa pemrograman Dart digunakan untuk mengeksekusi blok kode secara berulang selama kondisi yang ditentukan bernilai `true`. Selain `while`, Dart juga menyediakan varian `do-while` yang memastikan blok kode dijalankan minimal satu kali sebelum kondisi diperiksa.
 
 ## Attribute
-Beberapa bagian dan variasi utama dalam modul Dart For Loop meliputi:<br>
-• Statement 1 (Inisialisasi): Dijalankan satu kali sebelum blok perulangan dimulai untuk mendeklarasikan variabel penghitung.<br>
-• Statement 2 (Kondisi): Dievaluasi sebelum setiap iterasi dijalankan; perulangan berhenti jika bernilai `false`.<br>
-• Statement 3 (Increment/Decrement): Dijalankan setiap kali blok kode selesai dieksekusi untuk memperbarui nilai variabel penghitung.<br>
-• for-in Loop: Bentuk ringkas perulangan untuk membaca elemen koleksi (`Iterable`) secara berurutan tanpa indeks manual.<br>
-
+Beberapa komponen dan jenis perulangan utama dalam modul Dart While Loop meliputi:<br>
+• while (condition): Mengevaluasi kondisi boolean terlebih dahulu sebelum mengeksekusi blok kode di dalamnya.<br>
+• do { ... } while (condition): Menjalankan blok kode satu kali terlebih dahulu, kemudian mengulanginya selama kondisi bernilai `true`.<br>
+• Variabel Penghitung (Counter): Variabel bertipe `var` atau `int` (bukan `final`/`const`) yang nilainya diubah di dalam loop agar kondisi berhenti dapat tercapai.<br>
 
 ## Example
 
-Conain of example of code
+### code snippet 1
+```dart
+void main() {
+  var i = 0;
+  while (i < 5) {
+    print('While dasar: $i');
+    i++;
+  }
+}
+```
 
-###  Contoh 1
-![Dart-For-Loop 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop1.png)
+### code snippet 2
+```dart
+void main() {
+  int hitungMundur = 3;
+  while (hitungMundur > 0) {
+    print('Hitung mundur: $hitungMundur');
+    hitungMundur--;
+  }
+}
+```
 
-###  Contoh 2
-![Dart-For-Loop 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop2.png)
+### code snippet 3
+```dart
+void main() {
+  int angka = 1;
+  int total = 0;
+  while (angka <= 5) {
+    total += angka;
+    angka++;
+  }
+  print('Total penjumlahan: $total');
+}
+```
 
-###  Contoh 3
-![Dart-For-Loop 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop3.png)
+### code snippet 4
+```dart
+void main() {
+  int x = 0;
+  do {
+    print('Do-While ke-$x');
+    x++;
+  } while (x < 3);
+}
+```
 
-###  Contoh 4
-![Dart-For-Loop 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop4.png)
+### code snippet 5
+```dart
+void main() {
+  int nilai = 10;
+  do {
+    print('Tetap jalan sekali meski nilai = $nilai');
+    nilai++;
+  } while (nilai < 5);
+}
+```
 
-###  Contoh 5
-![Dart-For-Loop 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-while-loop5.png)
+## Security and Privacy
+• Pencegahan Infinite Loop (Denial of Service): Kondisi perulangan yang tidak pernah bernilai `false` akan menyebabkan *infinite loop* yang menghabiskan memori dan CPU perangkat hingga aplikasi mengalami *hang* atau *crash*.<br>
+• Validasi Batas Iterasi: Ketika kondisi perulangan bergantung pada input eksternal, wajib diterapkan batas maksimum iterasi untuk mencegah penyalahgunaan sumber daya.
 
 ## Technical Summary
 • Pre-Test vs Post-Test Loop: Perulangan `while` merupakan *pre-test loop* (memeriksa kondisi di awal), sedangkan `do-while` merupakan *post-test loop* (memeriksa kondisi di akhir iterasi).<br>
