@@ -1,8 +1,8 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "Dart Classes/Object"
-group: 3C
-sorts: 1
+group: Dart
+sorts: 52
 terms: "programing"
 owner: Alifia Bunga Humaira
 description: "Membuat class dan object di Dart"
