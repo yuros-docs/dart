@@ -1,5 +1,5 @@
 ---
-date: 25-12-2026
+date: 25-12-2026T09:00:00+07:00.
 title: "Dart Scope"
 group: "Dart Programming"
 sorts: 2
