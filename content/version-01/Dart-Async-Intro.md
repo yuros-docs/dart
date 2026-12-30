@@ -4,7 +4,7 @@ title: "Dart Async Intro"
 group: "Dart"
 sorts: 72
 terms: "programming"
-owner: "Shalwa Hilma"
+owner: "shalwa hilma"
 description: "Pengenalan kode asynchronous, synchronous, dan event loop pada Dart."
 ---
 
@@ -178,6 +178,13 @@ Waktunya istirahat
 **Penjelasan:**
 
 Program mencetak pesan pertama dan terakhir terlebih dahulu. Pesan pengingat muncul setelah jeda dua detik.
+
+## Technical Summary
+Contain of information about tecnical things
+
+## Spesifications
+
+Contain of information about technology spesification
 
 ## Compability
 
