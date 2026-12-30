@@ -48,8 +48,6 @@ description: "dokumentasi penjelasan dart records dan patterns"
 
 -dapat digunakan pada perulangan for-in untuk mengambil data dari setiap elemen
 ## Example
-
-Conain of example of code
 berikut contoh-contohnya 
 
 ###  code snipet 1 -- membuat dart record 
