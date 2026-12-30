@@ -22,8 +22,10 @@ map() dan where(): Metode map() menjalankan fungsi pada setiap item dan memberik
 reduce() dan fold(): Metode reduce() and fold() menggabungkan semua item menjadi satu nilai. reduce() dimulai dengan item pertama, lalu menggabungkannya dengan setiap item berikutnya. fold() dimulai dengan nilai yang Anda berikan. Gunakan fold() saat daftar bisa kosong, atau saat hasilnya memiliki tipe lain selain item.
 join() dan reversed: Metode ini join()menggabungkan semua item menjadi satu string, dengan pemisah yang Anda berikan. Properti tersebut reversedmemberikan item-item tersebut dalam urutan terbalik.
 any() dan every(): Metode ini any()akan mengembalikan nilai truejika setidaknya satu item lolos uji. Metode ini hanya every()akan mengembalikan nilai truejika semua item lolos uji.
+
 ## Attribute
 Dokumentasi ini berada pada tingkat dasar hingga menengah dengan fokus pada pengolahan koleksi `List` dan `Iterable` di Dart. Cakupan materinya menggabungkan teknik perulangan dan metode bawaan untuk iterasi, penyaringan, pengurutan, transformasi, serta agregasi data melalui 5 contoh kode.
+
 ## Example
 ### contoh 1 perulangan for-in
 void main() {
@@ -62,12 +64,21 @@ void main() {
 
 ## Security and Privacy
 tidak ada dampak keamanan dan privasi karena pada contoh ini seluruh elemen berupa nilai statis di memoir lokal. di aplikasi nyata, mutase list saat iterasi dapat memicu gangguan stabilitas state, sementara pemanggilan reduce() pada koleksi kosong atau pencetakan hasil join() atas data sensitif ke log berpotensi memicu crash maupun kebocoran informasi.
+
 ## Technical Summary
 operasi map() dan where() bersifat lazy dan menghasilkan iterable hingga dikoleksi ulang lewat toList(), sedangkan sort() melakukan mutase in-place berbasis comparator dan for-in mengandalkan iterator yang memantau perubahan Panjang koleksi.
+
 ## Spesifications
 mengacu pada Pustaka inti dart:core (List, Iterable, Comparable.compareTo) untuk operasi iterasi, transformasi, dan pengurutan standar tanpa dependensi paket pihak ketiga.
+
 ## Compability
-seluruh perulangan dan metode list pada dokumentasi ini kompatibel penuh di Dart SDK (VM/Native), kompilasi web, serta framework Flutter. catatan kompatibilitas versi terutama berlaku pada fitur tambahan seperti properti indexed yang mensyaratkan versi Dart SDK yang mendukung records.
+
+| Lingkungan / Versi | Status Kompatibilitas | Catatan |
+| :--- | :--- | :--- |
+| Dart SDK 3.x (Null Safety) | Didukung penuh | Sintaks koleksi, *loop*, dan fungsi mengikuti standar modern |
+| Flutter (Android / iOS / Web / Desktop) | Didukung penuh | Berjalan tanpa perubahan sintaks inti Dart |
+| Dart CLI / Server | Didukung penuh | Dapat dijalankan langsung lewat `dart run` |
+
 ## Reference
 list of reference for documentation compilation, Use APA Style of citation
 - W3Schools. (n.d.). SQL Dart List Looping. W3Schools.
