@@ -1,41 +1,78 @@
 ---
-Date: 2026-12-27
-Title: "Dart For Loop"
-Group: "Dart"
-Sorts: 27
-Terms: "Programing"
-Owner: Mohandes Faiz Ezzati
-Description: "Dokumentasi penggunaan struktur perulangan for dan for-in dalam bahasa pemrograman Dart."
+date: 2026-12-28
+title: "Dart For Loop"
+group: "Dart"
+sorts: 27
+terms: "Programing"
+owner: Mohandes Faiz Ezzati
+description: "Dokumentasi penggunaan struktur perulangan for dan for-in dalam bahasa pemrograman Dart."
 ---
 
 ## General
-Perulangan `while` dalam bahasa pemrograman Dart digunakan untuk mengeksekusi blok kode secara berulang selama kondisi yang ditentukan bernilai `true`. Selain `while`, Dart juga menyediakan varian `do-while` yang memastikan blok kode dijalankan minimal satu kali sebelum kondisi diperiksa.
+Perulangan `for` dalam bahasa pemrograman Dart digunakan ketika jumlah iterasi atau perulangan sudah diketahui secara pasti. Dart juga mendukung perulangan bersarang (*nested loop*) serta perulangan `for-in` untuk menelusuri setiap elemen di dalam koleksi data seperti `List` atau `Set`.
 
 ## Attribute
-Beberapa komponen dan jenis perulangan utama dalam modul Dart While Loop meliputi:<br>
-• while (condition): Mengevaluasi kondisi boolean terlebih dahulu sebelum mengeksekusi blok kode di dalamnya.<br>
-• do { ... } while (condition): Menjalankan blok kode satu kali terlebih dahulu, kemudian mengulanginya selama kondisi bernilai `true`.<br>
-• Variabel Penghitung (Counter): Variabel bertipe `var` atau `int` (bukan `final`/`const`) yang nilainya diubah di dalam loop agar kondisi berhenti dapat tercapai.<br>
+Beberapa bagian dan variasi utama dalam modul Dart For Loop meliputi:<br>
+• Statement 1 (Inisialisasi): Dijalankan satu kali sebelum blok perulangan dimulai untuk mendeklarasikan variabel penghitung.<br>
+• Statement 2 (Kondisi): Dievaluasi sebelum setiap iterasi dijalankan; perulangan berhenti jika bernilai `false`.<br>
+• Statement 3 (Increment/Decrement): Dijalankan setiap kali blok kode selesai dieksekusi untuk memperbarui nilai variabel penghitung.<br>
+• for-in Loop: Bentuk ringkas perulangan untuk membaca elemen koleksi (`Iterable`) secara berurutan tanpa indeks manual.<br>
 
 ## Example
 
-Conain of example of code
+### code snippet 1
+```dart
+void main() {
+  for (var i = 0; i < 5; i++) {
+    print('For dasar: $i');
+  }
+}
+```
 
-###  Contoh 1
-![Dart-While-Loop 1](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop1.png)
+### code snippet 2
+```dart
+void main() {
+  for (int i = 0; i <= 10; i += 2) {
+    print('Bilangan genap: $i');
+  }
+}
+```
 
-###  Contoh 2
-![Dart-While-Loop 2](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop2.png)
+### code snippet 3
+```dart
+void main() {
+  for (int i = 5; i >= 1; i--) {
+    print('Mundur: $i');
+  }
+}
+```
 
-###  Contoh 3
-![Dart-While-Loop 3](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop3.png)
+### code snippet 4
+```dart
+void main() {
+  for (int baris = 1; baris <= 3; baris++) {
+    String bintang = '';
+    for (int kolom = 1; kolom <= baris; kolom++) {
+      bintang += '* ';
+    }
+    print(bintang);
+  }
+}
+```
 
-###  Contoh 4
-![Dart-While-Loop 4](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop4.png)
+### code snippet 5
+```dart
+void main() {
+  var daftarBuku = ['Algoritma', 'Basis Data', 'Pemrograman Web'];
+  for (var buku in daftarBuku) {
+    print('Buku: $buku');
+  }
+}
+```
 
-###  Contoh 5
-![Dart-While-Loop 5](https://github.com/fais-lib/remed-algo/blob/main/dart/images/dart-for-loop5.png)
-
+## Security and Privacy
+• Pencegahan Out-of-Bounds Error: Saat melakukan iterasi indeks pada koleksi data, batas kondisi harus disesuaikan dengan panjang koleksi (`.length`) agar tidak memicu pengecualian *RangeError*.<br>
+• Kompleksitas Komputasi: Penggunaan *nested for loop* pada data berukuran besar berpotensi meningkatkan kompleksitas waktu menjadi $O(n^2)$ yang dapat memperlambat respons aplikasi.
 
 ## Technical Summary
 • Block Scope Variabel: Variabel penghitung yang dideklarasikan di dalam kurung `for (var i = 0; ...)` hanya berlaku di dalam cakupan (*scope*) blok perulangan tersebut.<br>
