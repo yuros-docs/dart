@@ -22,8 +22,6 @@ Dart OOP
 
 ## Example
 
-Conain of example of code
-
 ###  Encapsulation
 ```
 class Dompet {
@@ -132,6 +130,5 @@ memakai Dart 3
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
 - ref 1: Dart. (n.d.-a). Classes. https://dart.dev/language/classes
 - ref 2: Dart. (n.d.-b). Mixins. https://dart.dev/language/mixins
