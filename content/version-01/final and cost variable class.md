@@ -4,7 +4,7 @@ title:  dart variable final and const
 group: "3"
 sorts: 1
 terms: "programing"
-owner:SITI NUR HANIFAH
+owner: SITI NUR HANIFAH
 description: Dokumentasi Penggunaan VARIABEL FINAL DAN CONST
 ---
 
