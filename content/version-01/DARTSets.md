@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Dart Sets"
-Group: "Dart"
-Sorts: 35
-Terms: "Programing"
-Owner: Alif Aswangga Sasikirana Firas
-Description: "Dokumentasi struktur data Set di Dart untuk menyimpan koleksi elemen unik tanpa duplikasi."
+date: 2026-12-28
+title: "Dart Sets"
+group: "Dart"
+sorts: 35
+terms: "Programing"
+owner: Alif Aswangga Sasikirana Firas
+description: "Dokumentasi struktur data Set di Dart untuk menyimpan koleksi elemen unik tanpa duplikasi."
 ---
 
 ## General
@@ -20,8 +20,6 @@ Beberapa metode dan properti utama dalam modul Dart Sets meliputi:<br>
 • union(other) & intersection(other): Operasi himpunan untuk menggabungkan dua `Set` atau mencari elemen irisan yang sama di antara keduanya.<br>
 
 ## Example
-
-Contain of example of code
 
 ### code snipet 1
 ```dart
@@ -72,6 +70,12 @@ void main() {
   print(setA.intersection(setB)); // Output: {3}
 }
 ```
+## Security and Privacy
+
+- **Validasi data unik**: `Set` memang mencegah duplikasi elemen secara otomatis, namun tidak memvalidasi keamanan isi data (seperti input berbahaya atau karakter injeksi) sebelum dimasukkan ke dalam koleksi.
+- **Immutability saat berbagi data**: Jika `Set` berisi daftar izin (*role/permissions*), bungkus dengan `Set.unmodifiable(...)` agar tidak bisa diubah secara tidak sengaja maupun oleh modul lain di runtime.
+- **Jangan simpan data sensitif di log**: Memanggil `.toString()` pada `Set` yang menyimpan token, email, atau ID pengguna berisiko membocorkan data pribadi ke file log atau konsol debug.
+
 ## Technical Summary
 • Kurung Kurawal Kosong `{}`: Dalam Dart, penulisan `var x = {};` tanpa tipe data akan dianggap sebagai `Map` kosong, bukan `Set`, sehingga `Set` kosong wajib ditulis dengan tipe eksplisit seperti `var x = <String>{};`.<br>
 • Pencarian Cepat: Struktur `LinkedHashSet` bawaan Dart menyimpan urutan penyisipan elemen sekaligus memberikan waktu pencarian elemen (`contains`) yang sangat cepat ($O(1)$).
