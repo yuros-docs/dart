@@ -28,7 +28,7 @@ return  : Untuk mengirimkan nilai kembali ke kode yang memanggilnya.
 
 ## Example
 
-## Code Snipet 1
+### Code Snipet 1
 Contoh kode Dart Return :
 
 ```
@@ -42,7 +42,7 @@ void main() {
 }
 ```
 
-##  Code Snipet 2
+###  Code Snipet 2
 Contoh kode Dart Return :
 
 ```
@@ -57,7 +57,7 @@ void main() {
 
 ```
 
-##  Code Snipet 3
+### Code Snipet 3
 Contoh Kode Early Return:
 
 ```
@@ -80,7 +80,7 @@ void main() {
 }
 ```
 
-##  Code Snipet 4
+### Code Snipet 4
 Contoh Kode Void Return :
 
 ```
@@ -97,7 +97,7 @@ void main() {
 }
 ``` 
 
-##  Code Snipet 5
+###  Code Snipet 5
 Contoh kode yang gagal running karena mengembalikan nilai dengan tipe yang salah:
 
 ```
