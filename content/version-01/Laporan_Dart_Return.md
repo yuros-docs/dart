@@ -98,9 +98,10 @@ void main() {
   print(getScore());
 }
 ```
-
+## Security and Privacy 
+- Gunakan Unmodifiable View: Bungkus koleksi dengan List.unmodifiable() atau Map.unmodifiable() sebelum mengembalikannya.
 ## Technical Summary
--
+- return  : Untuk mengirimkan nilai kembali ke kode yang memanggilnya.
 ## Spesifications
 - Dart Programming Language Specification
   
@@ -110,5 +111,6 @@ void main() {
 | Typejs V3| Didukung  | Return didukung sejak versi tersebut |
 
 ## Reference
-- W3Schools.(2026). Dart Return: https://www.w3schools.com/dart/dart_return.php
-- Dart. (2026). Dart Language Specification : https://dart.dev/resources/language/spec
+- W3Schools.(2026). Dart Return. https://www.w3schools.com/dart/dart_return.php
+- Dart. (2026). Dart Language Specification. https://dart.dev/resources/language/spec
+- API. (2026). dartcollectionUnmodifiableListView class. https://api.dart.dev/dart-collection/UnmodifiableListView-class.html
