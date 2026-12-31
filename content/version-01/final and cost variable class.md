@@ -35,7 +35,7 @@ Conain of example of code
 ###  code snipet 1
 
 Menyimpan teks, bilangan bulat, desimal, dan boolean, lalu mencetaknya memakai *string interpolation*.
-
+```
 void main() {
  Pakai var (tipe ditentukan otomatis)
   var nama = 'Anifa';
@@ -52,7 +52,7 @@ void main() {
   print('Aktif  : $aktifKuliah');
 }
 
-
+```
 ###  code snipet 2
 
 Memperlihatkan variabel yang nilainya diubah, variabel nullable (`int?`) yang bernilai awal `null`, serta variabel `late` yang diisi belakangan sebelum dibaca.
