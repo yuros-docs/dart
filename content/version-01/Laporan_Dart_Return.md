@@ -28,8 +28,9 @@ return  : Untuk mengirimkan nilai kembali ke kode yang memanggilnya.
 
 ## Example
 
-###  Code Snipet 1
+### Code Snipet 1
 Contoh kode Dart Return :
+
 ```
 int multiplyByFive(int x) {
   return x * 7;
@@ -40,8 +41,10 @@ void main() {
   print(multiplyByFive(9));
 }
 ```
-##  Code Snipet 2
+
+###  Code Snipet 2
 Contoh kode Dart Return :
+
 ```
 double area(double width, double height) {
   return width * height;
@@ -51,9 +54,12 @@ void main() {
   double bedroom = area(3.0, 3.0);
   print('Total: ${kitchen + bedroom} square meters');
 }
+
 ```
-##  Code Snipet 3
+
+### Code Snipet 3
 Contoh Kode Early Return:
+
 ```
 String grade(int score) {
   if (score >= 86) {
@@ -73,8 +79,10 @@ void main() {
   print(grade(30));
 }
 ```
-##  Code Snipet 4
+
+### Code Snipet 4
 Contoh Kode Void Return :
+
 ```
 void checkAge(int age) {
   if (age < 0) {
@@ -87,9 +95,11 @@ void main() {
   checkAge(25);
   checkAge(-3);
 }
-```
-##  Code Snipet 5
+``` 
+
+###  Code Snipet 5
 Contoh kode yang gagal running karena mengembalikan nilai dengan tipe yang salah:
+
 ```
 int getScore() {
   return 'ten';
@@ -99,8 +109,10 @@ void main() {
 }
 ```
 
+## Security and Privacy 
+- Gunakan Unmodifiable View: Bungkus koleksi dengan List.unmodifiable() atau Map.unmodifiable() sebelum mengembalikannya.
 ## Technical Summary
--
+- return  : Untuk mengirimkan nilai kembali ke kode yang memanggilnya.
 ## Spesifications
 - Dart Programming Language Specification
   
@@ -110,5 +122,6 @@ void main() {
 | Typejs V3| Didukung  | Return didukung sejak versi tersebut |
 
 ## Reference
-- W3Schools.(2026). Dart Return: https://www.w3schools.com/dart/dart_return.php
-- Dart. (2026). Dart Language Specification : https://dart.dev/resources/language/spec
+- W3Schools.(2026). Dart Return. https://www.w3schools.com/dart/dart_return.php
+- Dart. (2026). Dart Language Specification. https://dart.dev/resources/language/spec
+- API. (2026). dartcollectionUnmodifiableListView class. https://api.dart.dev/dart-collection/UnmodifiableListView-class.html
