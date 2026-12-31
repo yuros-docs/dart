@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T9:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: Dart, Arrow Function 
 group: Dart
 sorts: 46
@@ -66,6 +66,8 @@ void main() {
   print(add(3, 4));
 }
 ```
+## Security and Privacy 
+- Gunakan blok fungsi biasa: Gunakan ({ ... }) untuk logika yang berkaitan dengan keamanan, autentikasi, atau sanitasi input agar setiap langkah mudah diaudit.
 ## Technical Summary
 - Fungsi panah memiliki tipe kembalian, nama, parameter, panah, dan satu ekspresi.Ekspresi adalah bagian kode yang memberikan nilai. Nilai ekspresi akan dikembalikan secara otomatis.
 - Fungsi Panah bisa menerima lebih dari satu parameter. Panah bisa mengembalikan string,nilai boolean,menggunakan operator kondisional "?" / ":" untuk memilih di antara dua nilai dalam satu ekspresi.
