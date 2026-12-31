@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Dart Access Map Items"
-Group: "Dart"
-Sorts: 41
-Terms: "Programing"
-Owner: Alif Aswangga Sasikirana Firas
-Description: "Dokumentasi cara membaca, mengubah, menambah, dan menghapus elemen di dalam Dart Map."
+date: 2026-12-28
+title: "Dart Access Map Items"
+group: "Dart"
+sorts: 41
+terms: "Programing"
+owner: Alif Aswangga Sasikirana Firas
+description: "Dokumentasi cara membaca, mengubah, menambah, dan menghapus elemen di dalam Dart Map."
 ---
 
 ## General
@@ -20,8 +20,6 @@ Beberapa operasi dan metode utama dalam modul Dart Access Map Items meliputi:<br
 • keys & values: Properti *iterable* untuk mengambil seluruh daftar kunci atau seluruh daftar nilai dari `Map`.<br>
 
 ## Example
-
-Contain of example of code
 
 ### Contoh 1
 ```dart
@@ -71,6 +69,12 @@ void main() {
   print(mahasiswa['alamat'] ?? 'Tidak tersedia'); // Output: Tidak tersedia
 }
 ```
+
+## Security and Privacy
+
+- **Null safety saat mengakses key**: Mengakses *key* yang tidak ada dengan `map['key']` akan mengembalikan `null`. Selalu lakukan pengecekan `null` atau gunakan `containsKey()` agar tidak memicu *crash* (*null pointer exception*) atau melewati logika validasi keamanan.
+- **Hindari *key injection* / *dynamic lookup* bebas**: Jangan langsung menggunakan input mentah dari pengguna sebagai *key* untuk mengakses `Map` yang berisi konfigurasi internal atau data sensitif tanpa melakukan *allowlist* terlebih dahulu.
+- **Fallback nilai default yang aman**: Saat memakai operator *null-coalescing* (`??`) ketika membaca nilai dari `Map`, pastikan nilai *default*-nya bersifat aman (*fail-safe*), misalnya `false` atau akses ditolak, bukan `true`.
 
 ## Technical Summary
 • Tipe Kembalian Nullable: Operasi pembacaan `map[key]` selalu menghasilkan tipe *nullable* (misal `String?`) karena Dart mengantisipasi kemungkinan *key* yang dicari tidak ada di dalam `Map`.<br>
