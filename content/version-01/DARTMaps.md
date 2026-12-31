@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28
-Title: "Dart Maps"
-Group: "Dart"
-Sorts: 40
-Terms: "Programing"
-Owner: Alif Aswangga Sasikirana Firas
-Description: "Dokumentasi struktur data Map di Dart untuk menyimpan pasangan kunci (key) dan nilai (value)."
+date: 2026-12-28
+title: "Dart Maps"
+group: "Dart"
+sorts: 40
+terms: "Programing"
+owner: Alif Aswangga Sasikirana Firas
+description: "Dokumentasi struktur data Map di Dart untuk menyimpan pasangan kunci (key) dan nilai (value)."
 ---
 
 ## General
@@ -82,6 +82,12 @@ void main() {
   print(gabunganMap); // Output: {a: 1, b: 2, c: 3, d: 4}
 }
 ```
+
+## Security and Privacy
+
+- **Validasi key dan value dari luar**: Saat membentuk `Map` dari JSON atau input pengguna, selalu validasi nama *key* dan tipe *value* untuk mencegah *type error* atau penyisipan atribut yang tidak diinginkan (*mass assignment*).
+- **Proteksi data sensitif**: Hindari menyimpan kata sandi (*password*) atau token akses dalam bentuk *plain text* di dalam `Map` terlalu lama, dan pastikan tidak langsung mengekspor seluruh `Map` ke log maupun respons API.
+- **Kontrol mutasi**: Gunakan `Map.unmodifiable(...)` ketika membagikan data konfigurasi atau *lookup table* ke bagian aplikasi lain agar tidak dapat dimodifikasi secara sembarangan.
 
 ## Technical Summary
 • Keunikan Kunci (Unique Keys): Setiap *key* hanya dapat muncul satu kali dalam satu `Map`; jika *key* yang sama dituliskan dua kali, nilai yang paling akhir akan menimpa nilai sebelumnya.<br>
