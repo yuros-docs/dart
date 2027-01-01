@@ -13,7 +13,11 @@ Variabel adalah wadah yang digunakan untuk menyimpan nilai di dalam program, mis
 
 **Fungsi Variabel**
 
-Variabel berfungsi untuk menyimpan data biar bisa dipake berkali-kali. Kalo datanya berubah, kita cukup ganti isi variabelnya aja.
+Variabel berfungsi untuk menyimpan data biar bisa dipake berkali-kali. Kalo datanya berubah, kita cukup ganti isi variabelnya aja
+
+
+Variabel adalah wadah yang digunakan untuk menyimpan nilai di dalam program, misalnya teks atau angka. Setiap variabel punya nama, biar nilai yang disimpan bisa dipanggil lagi. Jadi, variabel cocok digunakan ketika kita mau menyimpan data yang akan dipake di dalam program.
+Fungsi Variabel untuk menyimpan data biar bisa dipake berkali-kali. Kalo datanya berubah, kita cukup ganti isi variabel nya aja.
 
 ## Attribute
 
@@ -31,7 +35,6 @@ Variabel berfungsi untuk menyimpan data biar bisa dipake berkali-kali. Kalo data
 - **Case-sensitive:** Pembedaan huruf besar dan kecil.
 
 ## Example
-
 ### Code Snipet 1: 
 **Menggunakan var**
 
@@ -42,7 +45,7 @@ void main() {
 }
 ```
 
-### Code Snipet 2: 
+### Code Snipet 2
 **Menulis tipe data**
 
 ```dart
@@ -64,7 +67,7 @@ void main() {
 }
 ```
 
-### Code Snipet 4: 
+### Code Snipet 4:
 **Isi nilai belakang**
 
 ```dart
@@ -74,6 +77,7 @@ void main() {
   print(kota);
 }
 ```
+
 
 ### Code Snipet 5: 
 **Tipe boolean**
