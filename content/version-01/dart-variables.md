@@ -1,14 +1,20 @@
 ---
-date: 2026-12-29T09.00+07.00
+date: 2026-12-29T09:00:00+07:00
 title: Dart Variables
 group: Dart
 sorts: 6
-terms: variables, var, string, int, double, bool, type inference, identifer
+terms: programming
 owner: Fiona Ardelia Syafa
 description: Penjelasan mengenai variabel dalam bahasa pemrograman Dart, termasuk deklarasi, tipe data, perubahan nilai, dan aturan penamaan variabel
 ---
 
 ## General
+Variabel adalah wadah yang digunakan untuk menyimpan nilai di dalam program, misalnya teks atau angka. Setiap variabel punya nama, biar nilai yang disimpan bisa dipanggil lagi. Jadi, variabel cocok digunakan ketika kita mau menyimpan data yang akan dipake di dalam program.
+
+**Fungsi Variabel**
+
+Variabel berfungsi untuk menyimpan data biar bisa dipake berkali-kali. Kalo datanya berubah, kita cukup ganti isi variabelnya aja
+
 
 Variabel adalah wadah yang digunakan untuk menyimpan nilai di dalam program, misalnya teks atau angka. Setiap variabel punya nama, biar nilai yang disimpan bisa dipanggil lagi. Jadi, variabel cocok digunakan ketika kita mau menyimpan data yang akan dipake di dalam program.
 Fungsi Variabel untuk menyimpan data biar bisa dipake berkali-kali. Kalo datanya berubah, kita cukup ganti isi variabel nya aja.
@@ -29,9 +35,7 @@ Fungsi Variabel untuk menyimpan data biar bisa dipake berkali-kali. Kalo datanya
 - **Case-sensitive:** Pembedaan huruf besar dan kecil.
 
 ## Example
-
-### Code Snipet 1
-
+### Code Snipet 1: 
 **Menggunakan var**
 
 ```dart
@@ -42,7 +46,6 @@ void main() {
 ```
 
 ### Code Snipet 2
-
 **Menulis tipe data**
 
 ```dart
@@ -53,8 +56,7 @@ void main() {
 }
 ```
 
-### Code Snipet 3
-
+### Code Snipet 3: 
 **Mengubah nilai**
 
 ```dart
@@ -65,8 +67,7 @@ void main() {
 }
 ```
 
-### Code Snipet 4
-
+### Code Snipet 4:
 **Isi nilai belakang**
 
 ```dart
@@ -77,8 +78,8 @@ void main() {
 }
 ```
 
-### Code Snipet 5
 
+### Code Snipet 5: 
 **Tipe boolean**
 
 ```dart
